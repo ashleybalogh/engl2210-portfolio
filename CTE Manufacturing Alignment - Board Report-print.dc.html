@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&amp;family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  doc-page:not(:defined){visibility:hidden}
+  body{margin:0;background:#e7e9ec;}
+  .prompt{font-family:'Libre Franklin',sans-serif;font-size:12.5px;line-height:1.55;color:#8a5a12;background:#fbf3e2;border:1px dashed #d8b871;border-radius:4px;padding:9px 12px;margin:10px 0;font-style:italic;}
+  .prompt::before{content:"✎ TO EXPAND — ";font-style:normal;font-weight:600;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.04em;color:#a06a12;}
+  hb{display:inline-block;width:15px;height:15px;border-radius:50%;border:1.5px solid #12263a;vertical-align:-2px;}
+</style>
+</helmet>
+<x-import component-from-global-scope="doc-page" from="./doc-page.js" size="letter" margin="0.85in" hint-size="100%,100%">
+
+  <div slot="header" style="display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#98a2ad;padding-bottom:4px;border-bottom:1px solid #e4e7eb;">
+    <span>CTE–Manufacturing Workforce Alignment</span>
+    <span>RRPS Board of Education</span>
+  </div>
+
+  <div slot="footer" style="display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#98a2ad;padding-top:4px;border-top:1px solid #e4e7eb;">
+    <span>{{ statusLabel }}</span>
+    <span>Prepared for the Board of Education</span>
+  </div>
+
+  <!-- ============ TITLE PAGE ============ -->
+  <section data-screen-label="Title page" style="break-after:page;min-height:9in;display:flex;flex-direction:column;">
+    <div style="border-top:4px solid #12263a;padding-top:16px;display:flex;justify-content:space-between;align-items:baseline;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;font-weight:600;">
+      
+      
+    </div>
+
+    <!-- centered title block -->
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:36px 0;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#b0453b;font-weight:600;">Career &amp; Technical Education</div>
+      <h1 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:40px;line-height:1.12;letter-spacing:-.015em;color:#12263a;margin:20px 0 0;max-width:20ch;">CTE–Manufacturing Workforce Alignment in the Rio Rancho and Albuquerque Metro</h1>
+      <div style="width:64px;height:3px;background:#b0453b;margin:26px 0 0;"></div>
+      <p style="font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:20px;line-height:1.4;color:#4a5763;margin:22px 0 0;max-width:34ch;">An Analysis for the RRPS Board of Education</p>
+    </div>
+
+    <!-- credit block -->
+    <div style="border-top:1px solid #dbe0e6;padding-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#98a2ad;">Prepared for</div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-size:15px;font-weight:600;color:#12263a;margin-top:5px;line-height:1.35;">Rio Rancho Public Schools<br>Board of Education</div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#98a2ad;">Prepared by</div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-size:15px;font-weight:600;color:#12263a;margin-top:5px;line-height:1.35;">Ashley Balogh<br><span style="font-weight:400;color:#4a5763;font-size:13.5px;">Student, UNM</span></div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#98a2ad;">Course</div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-size:14px;font-weight:500;color:#12263a;margin-top:5px;line-height:1.4;">ENGL 2210 · Professional and Technical Writing<br><span style="font-weight:400;color:#4a5763;font-size:13px;">University of New Mexico</span></div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#98a2ad;">Date</div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-size:14px;font-weight:500;color:#12263a;margin-top:5px;line-height:1.4;">{{ submissionDate }}</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REPORT HEADER ============ -->
+  <div style="border-top:4px solid #12263a;padding-top:20px;margin-bottom:6px;">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;font-weight:600;">
+      <span>Analytical Report · Career &amp; Technical Education</span>
+      <span style="color:#98a2ad;">July 2026</span>
+    </div>
+  </div>
+
+  <h1 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:38px;line-height:1.08;letter-spacing:-.01em;color:#12263a;margin:14px 0 0;max-width:15ch;">CTE–Manufacturing Workforce Alignment in the Rio Rancho &amp; Albuquerque Metro</h1>
+
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:18px;font-style:italic;line-height:1.4;color:#4a5763;margin:16px 0 0;max-width:44ch;">An analysis of the gap between what RRPS career-technical education produces and what the metro's advanced-manufacturing employers hire.</p>
+
+  <div style="display:flex;gap:0;margin-top:26px;border-top:1px solid #dbe0e6;border-bottom:1px solid #dbe0e6;">
+    <div style="flex:1;padding:14px 18px 14px 0;border-right:1px solid #dbe0e6;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#98a2ad;">Prepared for</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:14px;font-weight:600;color:#12263a;margin-top:5px;">RRPS Board of Education</div>
+    </div>
+    <div style="flex:1;padding:14px 18px;border-right:1px solid #dbe0e6;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#98a2ad;">Scope</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:14px;font-weight:600;color:#12263a;margin-top:5px;">RioTECH &amp; the metro pipeline</div>
+    </div>
+    <div style="flex:1;padding:14px 0 14px 18px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#98a2ad;">Status</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:14px;font-weight:600;color:#b0453b;margin-top:5px;">{{ statusLabel }}</div>
+    </div>
+  </div>
+
+  <!-- ============ INTRODUCTION ============ -->
+  <h2 data-screen-label="Introduction" style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:24px;color:#12263a;margin:40px 0 0;padding-bottom:8px;border-bottom:2px solid #12263a;">Introduction</h2>
+
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.62;color:#39454f;margin:18px 0 0;">On January 21, 2026, Castelion broke ground on Project Ranger, a major hypersonic manufacturing campus in Rio Rancho. It will create 300 high-paying manufacturing jobs. (New Mexico Economic Development Department, "Castelion Breaks Ground"). Just two years earlier, Intel hosted a hiring event for its $3.5 billion expansion, which is expected to create at least 700 high-tech Intel jobs, with additional construction and ancillary job creation. (New Mexico Economic Development Department, "Intel Fab 9 Expansion"). New Mexico was ranked 6th nationally in manufacturing job growth. (New Mexico Economic Development Department, "New Mexico Ranks High"). Rio Rancho, in particular, is benefitting and is experiencing its own surge of manufacturing growth.</p>
+
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.62;color:#39454f;margin:12px 0 0;">In 2025, Rio Rancho Public Schools (RRPS) opened RioTECH, a $55M purpose-built Career-Technical Education (CTE) high school. The school opened with eight "pathways." None produce the credentials Intel and Castelion are actively hiring for, such as industrial automation, CNC machine-tool technology, or semiconductor processing. Central New Mexico Community College (CNM) currently has an industrial automation program designed in collaboration with Intel. This curriculum is available only at the community-college level. Though RioTECH offers dual-credit for its eight pathways, this program is not included in the available pathways and has not been extended to the high school level, where it would reach the most students at the earliest points in their careers. Intel's own entry-technician job postings ask for credentials no RRPS pathway currently produces. (Intel Corporation).</p>
+
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.62;color:#39454f;margin:12px 0 0;">This report was prepared for the RRPS Board of Education to provide an independent analysis of the alignment between RioTECH's current CTE pathway offerings and the technician-level workforce needs of Rio Rancho's growing advanced manufacturing sector.</p>
+
+  <!-- research question callout -->
+  <div style="margin:18px 0 0;border-left:3px solid #1d5c94;background:#f4f8fb;padding:14px 18px;border-radius:0 4px 4px 0;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#1d5c94;font-weight:600;">Central research question</div>
+    <p style="font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:16.5px;line-height:1.45;color:#12263a;margin:7px 0 0;">To what extent do RioTECH's current CTE pathways align with the technician-level workforce needs of Rio Rancho's advanced manufacturing sector?</p>
+  </div>
+
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.62;color:#39454f;margin:14px 0 0;">The report examines local manufacturing demand, the existing program landscape at RioTECH and CNM, national benchmarks and comparable models, and the employer-side dynamics that shape whether credentialed graduates succeed in manufacturing roles. It concludes with brief recommendations for the Board's consideration.</p>
+
+  <!-- ============ RESEARCH METHODS ============ -->
+  <h2 data-screen-label="Research methods" style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:24px;color:#12263a;margin:38px 0 0;padding-bottom:8px;border-bottom:2px solid #12263a;">Research methods and methodology</h2>
+
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.62;color:#39454f;margin:18px 0 0;">This report utilized three research streams. This multi-stream approach allowed for cross-referencing findings to identify convergences and inconsistencies, and to answer distinct dimensions of the central research question.</p>
+
+  <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;color:#1d5c94;margin:20px 0 0;">Online sources — manufacturing demand</h3>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:7px 0 0;">Online sources were used to examine local and national manufacturing demand and existing workforce programs, drawing on publicly available government and employer data. Sources include the Bureau of Labor Statistics, the New Mexico Economic Development Department, the Intel press room, and CNM and RRPS program documentation. Each source was evaluated for validity, relevance, accuracy, and authority. Government sources were prioritized for workforce data. Employers' self-reported quantitative and qualitative findings were used, though treated with caution consistent with Cappelli's finding that such data frequently reflects employer training investment as much as it does worker shortages.</p>
+
+  <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;color:#1d5c94;margin:16px 0 0;">Print sources — CTE alignment literature</h3>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:7px 0 0;">Print sources were used to examine national CTE alignment research through the UNM library. Four peer-reviewed academic sources were identified: Carruthers et al. on CTE-to-labor-market alignment; Sublett and Griffith on CTE course-taking patterns in high-wage fields; Georgetown CEW on manufacturing credential shifts; and Cappelli on the employer-side dynamics of reported workforce shortages. These helped cross-reference local findings against national patterns.</p>
+
+  <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;color:#1d5c94;margin:16px 0 0;">Empirical research — professional field observation</h3>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:7px 0 0;">Empirical research was primarily professional field observation conducted between January 2024 and the present. As a fractional Operational Excellence consultant conducting weekly on-site assessments at manufacturing sites across the United States, the author evaluated technician-level competency gaps and hiring challenges as reported directly by plant managers and operational leadership. This primary observation informed what manufacturers actually require at the technician level and how employer onboarding investment shapes whether credentialed candidates succeed.</p>
+
+  <!-- ===== TABLE 1 — RESEARCH DESIGN ===== -->
+  <figure style="margin:22px 0 8px;break-inside:avoid;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#1d5c94;font-weight:600;">Table 1 · Research design</div>
+    
+    <div style="height:1px;background:#dbe0e6;margin:14px 0 0;"></div>
+
+    <div style="font-family:'Libre Franklin',sans-serif;">
+      <div style="display:grid;grid-template-columns:1.05fr 1.5fr 1.5fr;padding:9px 0 7px;border-bottom:1.5px solid #12263a;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#7a8894;padding-right:12px;">Research stream</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#7a8894;padding-right:12px;">Primary sources used</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#7a8894;">Purpose</div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1.05fr 1.5fr 1.5fr;padding:12px 0;border-bottom:1px solid #eceff2;">
+        <div style="padding-right:12px;font-size:12.5px;font-weight:600;color:#12263a;line-height:1.4;">Online sources<br><span style="font-weight:400;color:#6b7885;">Manufacturing demand analysis</span></div>
+        <div style="padding-right:12px;font-size:12px;color:#39454f;line-height:1.45;">BLS Albuquerque MSA employment series; NM DWS Job Vacancy Survey 2025; NM EDD Intel &amp; Castelion announcements; Intel &amp; Castelion job postings</div>
+        <div style="font-size:12px;color:#39454f;line-height:1.45;">Establish current and projected technician-level demand from anchor employers and document the supply shortage</div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1.05fr 1.5fr 1.5fr;padding:12px 0;border-bottom:1px solid #eceff2;">
+        <div style="padding-right:12px;font-size:12.5px;font-weight:600;color:#12263a;line-height:1.4;">Print sources<br><span style="font-weight:400;color:#6b7885;">CTE alignment literature</span></div>
+        <div style="padding-right:12px;font-size:12px;color:#39454f;line-height:1.45;">Carruthers et al. (2024), <em>AERA Open</em>; Sublett &amp; Griffith (2019), Fordham Institute; Georgetown CEW (2019), <em>Upskilling and Downsizing in American Manufacturing</em></div>
+        <div style="font-size:12px;color:#39454f;line-height:1.45;">Contextualize RRPS findings against national research on CTE-to-labor-market alignment and manufacturing credential trends</div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1.05fr 1.5fr 1.5fr;padding:12px 0;border-bottom:1.5px solid #12263a;">
+        <div style="padding-right:12px;font-size:12.5px;font-weight:600;color:#12263a;line-height:1.4;">Empirical research<br><span style="font-weight:400;color:#6b7885;">Professional field observation</span></div>
+        <div style="padding-right:12px;font-size:12px;color:#39454f;line-height:1.45;">Balogh, A. On-site operational assessments at manufacturing facilities across multiple states; structured evaluation of technician-level competency gaps, hiring challenges, and skill requirements as reported by plant managers and operational leadership</div>
+        <div style="font-size:12px;color:#39454f;line-height:1.45;">Provide primary practitioner-level data on what manufacturers require at the technician level; direct industry observation</div>
+      </div>
+    </div>
+  </figure>
+
+  <!-- ============ RESULTS / KEY FINDINGS ============ -->
+  <h2 data-screen-label="Results" style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:24px;color:#12263a;margin:40px 0 0;padding-bottom:8px;border-bottom:2px solid #12263a;">Results / Key Findings</h2>
+
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:16px 0 0;">Results are organized across five findings that correspond to the report's research streams.</p>
+
+  <!-- Finding 1 -->
+  <div style="display:flex;gap:16px;margin-top:24px;align-items:baseline;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;color:#1d5c94;line-height:1;flex:none;width:34px;">01</div>
+    <div>
+      <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:18px;color:#12263a;margin:0;">What RRPS offers</h3>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:8px 0 0;">In spring 2025, RRPS opened RioTECH High School, a 70,000-square-foot facility and part of what has grown into a $100 million CTE complex: the $55 million RioTECH school building itself, plus a separate, adjacent CNM-run automotive/diesel/EV trades facility funded through the 2023 CNM General Obligation Bond. (Rio Rancho Observer, "RRPS Gives an Update"). In its first year, five RioTECH students qualified for the national SkillsUSA competition. (nm.news, "National Labor Leader"). RioTECH currently serves approximately 150 students and is designed to scale up to 250 students in grades 10–12 through a co-located CNM dual-credit partnership. (Rio Rancho Public Schools). This partnership is one of the school's strongest structural assets. RioTECH offers eight career pathways: Automotive Technology, Computer Information Systems, Digital Media, Plumbing and Gas Fitting, Residential Carpentry, Residential HVAC, Residential Wiring, and Welding. A planned Transportation Technology Center is set to open in fall 2026. (Central New Mexico Community College, "CNM, Rio Rancho Public Schools Partner"). Through the dual-credit partnership, students can earn industry credentials or a degree by the time they graduate. Notably absent are industrial automation and engineering technician pathways, which align with specific credentials sought by advanced manufacturing employers such as Intel and Castelion. (Central New Mexico Community College, <em>RioTECH Campus Programs</em>; Intel Corporation).</p>
+    </div>
+  </div>
+
+  <!-- Finding 2 -->
+  <div style="display:flex;gap:16px;margin-top:20px;align-items:baseline;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;color:#1d5c94;line-height:1;flex:none;width:34px;">02</div>
+    <div>
+      <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:18px;color:#12263a;margin:0;">The alignment gap</h3>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:8px 0 0;">Intel's Rio Rancho facility, the New Mexico Advanced Packaging Technology Manufacturing plant, currently offers a year-round Manufacturing Technician Internship program for students. Participation requires an AAS or a certificate in Automotive Technology, Aviation Technology, Electrical Trades, HVAC/Refrigeration, Industrial Automation (Mechatronics), or Machine Tool Technology. (Intel Corporation). The annual salary range for the internship is $48,600–$53,700, which is 2–10% above the New Mexico median salary for all workers. RioTECH covers partial adjacency with Automotive, HVAC, and Electrical but has no Mechatronics, Industrial Automation, CNC, or Semiconductor pathway. Intel has built a registered apprenticeship in Arizona; these apprenticeships are paid from day one, are one year in duration, and offer college credit. Intel has stated its intent to expand the apprenticeship to other U.S. sites with CHIPS Act funding. ("Intel Launches Its First US Apprenticeship").</p>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">CNM's Mechatronics program is SACA-certified and Intel-partnered. (Central New Mexico Community College, <em>Mechatronics</em>). Intel deepened its collaboration with CNM on the Mechatronics program. (Rio Rancho Observer, "Intel Announces Partnerships"). Other local manufacturers, such as General Mills, guarantee every graduate an interview. (Central New Mexico Community College, "Industries Across New Mexico"). APS students at the Advanced Technology Center can access it (Central New Mexico Community College, <em>Mechatronics</em>), but RRPS students at RioTECH cannot. This program produces exactly the credentials Intel's internship requires.</p>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">Field observations reflect plant managers frequently describing candidates as undertrained for operational context rather than unqualified. (Balogh). Cappelli documents that employer shortage complaints frequently reflect a decline in training investment rather than simply candidate absence; employer-provided training fell from 2.5 weeks per worker in 1979 to near zero by the early 1990s. (Cappelli).</p>
+    </div>
+  </div>
+
+  <!-- ===== FIGURE 1 — ALIGNMENT MATRIX ===== -->
+  <figure style="margin:24px 0 8px;break-inside:avoid;background:#fbfcfd;border:1px solid #e4e7eb;border-radius:6px;padding:22px 24px 18px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#1d5c94;font-weight:600;">Figure 1 · RioTECH pathway alignment with Intel &amp; Castelion technician requirements</div>
+    <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:17px;line-height:1.3;color:#12263a;margin:5px 0 0;max-width:52ch;">Not one of RioTECH's eight pathways is the mechatronics, machine-tool, or semiconductor program the anchor employers require.</div>
+    <div style="height:1px;background:#dbe0e6;margin:16px 0 4px;"></div>
+
+    <!-- matrix -->
+    <div style="font-family:'Libre Franklin',sans-serif;">
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:end;padding:8px 0 6px;border-bottom:1.5px solid #12263a;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#7a8894;">Pathway offered 2025–26</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#7a8894;text-align:center;">Intel<br>technician fit</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#7a8894;text-align:center;">Castelion<br>fit</div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:center;padding:9px 0;border-bottom:1px solid #eceff2;font-size:13.5px;color:#28323b;">
+        <div>Automotive Technology</div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 50%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Partial</span></div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 25%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Low</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:center;padding:9px 0;border-bottom:1px solid #eceff2;font-size:13.5px;color:#28323b;">
+        <div>Computer Information Systems</div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 25%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Low</span></div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 25%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Low</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:center;padding:9px 0;border-bottom:1px solid #eceff2;font-size:13.5px;color:#28323b;">
+        <div>Digital Media</div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:#fff;"></hb><span style="font-size:11.5px;color:#6b7885;">No</span></div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:#fff;"></hb><span style="font-size:11.5px;color:#6b7885;">No</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:center;padding:9px 0;border-bottom:1px solid #eceff2;font-size:13.5px;color:#28323b;">
+        <div>Plumbing &amp; Gas Fitting</div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 50%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Partial</span></div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 50%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Partial</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:center;padding:9px 0;border-bottom:1px solid #eceff2;font-size:13.5px;color:#28323b;">
+        <div>Residential Carpentry</div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:#fff;"></hb><span style="font-size:11.5px;color:#6b7885;">No</span></div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 25%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Low</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:center;padding:9px 0;border-bottom:1px solid #eceff2;font-size:13.5px;color:#28323b;">
+        <div>Residential HVAC</div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:#12263a;"></hb><span style="font-size:11.5px;color:#3d7a55;font-weight:600;">Yes</span></div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 50%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Partial</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:center;padding:9px 0;border-bottom:1px solid #eceff2;font-size:13.5px;color:#28323b;">
+        <div>Residential Wiring / Electrical</div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:#12263a;"></hb><span style="font-size:11.5px;color:#3d7a55;font-weight:600;">Yes</span></div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 50%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Partial</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 128px 128px;align-items:center;padding:9px 0;border-bottom:1.5px solid #12263a;font-size:13.5px;color:#28323b;">
+        <div>Welding</div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:conic-gradient(#12263a 0 50%,#fff 0);"></hb><span style="font-size:11.5px;color:#6b7885;">Partial</span></div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:7px;"><hb style="background:#12263a;"></hb><span style="font-size:11.5px;color:#3d7a55;font-weight:600;">Yes</span></div>
+      </div>
+
+      <!-- gap rows -->
+      <div style="display:grid;grid-template-columns:1fr 256px;align-items:center;padding:9px 0;border-bottom:1px solid #f0d9d6;background:#fdf4f3;margin:0 -8px;padding-left:8px;padding-right:8px;font-size:13.5px;color:#8f2f27;font-weight:600;">
+        <div>Mechatronics / Industrial Automation</div>
+        <div style="text-align:center;"><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.05em;background:#b0453b;color:#fff;padding:3px 9px;border-radius:3px;">GAP — NOT OFFERED</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 256px;align-items:center;padding:9px 0;border-bottom:1px solid #f0d9d6;background:#fdf4f3;margin:0 -8px;padding-left:8px;padding-right:8px;font-size:13.5px;color:#8f2f27;font-weight:600;">
+        <div>Machine Tool / CNC</div>
+        <div style="text-align:center;"><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.05em;background:#b0453b;color:#fff;padding:3px 9px;border-radius:3px;">GAP — NOT OFFERED</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 256px;align-items:center;padding:9px 0;background:#fdf4f3;margin:0 -8px;padding-left:8px;padding-right:8px;font-size:13.5px;color:#8f2f27;font-weight:600;">
+        <div>Semiconductor processing / cleanroom</div>
+        <div style="text-align:center;"><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.05em;background:#b0453b;color:#fff;padding:3px 9px;border-radius:3px;">GAP — NOT OFFERED</span></div>
+      </div>
+    </div>
+
+    <!-- legend -->
+    <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-family:'Libre Franklin',sans-serif;font-size:11px;color:#6b7885;">
+      <span style="display:flex;align-items:center;gap:6px;"><hb style="width:13px;height:13px;background:#12263a;"></hb>Named credential</span>
+      <span style="display:flex;align-items:center;gap:6px;"><hb style="width:13px;height:13px;background:conic-gradient(#12263a 0 50%,#fff 0);"></hb>Partial adjacency</span>
+      <span style="display:flex;align-items:center;gap:6px;"><hb style="width:13px;height:13px;background:conic-gradient(#12263a 0 25%,#fff 0);"></hb>Low overlap</span>
+      <span style="display:flex;align-items:center;gap:6px;"><hb style="width:13px;height:13px;background:#fff;"></hb>No overlap</span>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#98a2ad;margin-top:12px;letter-spacing:.02em;">Source: RRPS/CNM RioTECH pathway list; Intel Rio Rancho manufacturing-technician postings; Castelion Project Ranger scope.</figcaption>
+  </figure>
+
+  <!-- Finding 3 -->
+  <div style="display:flex;gap:16px;margin-top:22px;align-items:baseline;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;color:#1d5c94;line-height:1;flex:none;width:34px;">03</div>
+    <div>
+      <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:18px;color:#12263a;margin:0;">Demand is large, local, growing, and unmet</h3>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:8px 0 0;">The Albuquerque metro manufacturing job market employed 16,800 workers in 2025. (Bureau of Labor Statistics). Intel's $3.5B Fab 9 expansion created 700 permanent jobs, and Castelion's Project Ranger will add approximately 300 more, with salaries averaging $100,000 per year. (New Mexico Economic Development Department, "Intel Fab 9 Expansion"; "Castelion Breaks Ground"). Statewide, New Mexico ranked 6th nationally in manufacturing job growth from August 2024 to August 2025. (New Mexico Economic Development Department, "New Mexico Ranks High"). That growth also corresponds to wage growth of +5.7% year over year, ranking 5th nationally, where the national average was 3%. (New Mexico Economic Development Department, "New Mexico Ranks High").</p>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">Nationwide, 75% of manufacturing employers report difficulty filling positions — the highest of any sector. (ManpowerGroup). Christy Pambianchi, Intel's Chief People Officer, reports that "there is a very small pool of trained applicants with this specific skill set." (as quoted in "Intel Launches Its First US Apprenticeship").</p>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">This shortage reflects both a credential gap and this decline in employer training investment. Workcred found that manufacturing employers consistently rely on local training partners — community colleges and high schools — to meet their workforce needs, reinforcing the role RRPS can play in the local pipeline. (Workcred).</p>
+    </div>
+  </div>
+
+  <!-- ===== FIGURE 2 — DEMAND SNAPSHOT ===== -->
+  <figure style="margin:24px 0 8px;break-inside:avoid;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#1d5c94;font-weight:600;">Figure 2 · Demand sizing</div>
+    <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:17px;line-height:1.3;color:#12263a;margin:5px 0 0;max-width:52ch;">A ~16,800-job sector is adding 1,000+ well-paid technician roles the K-12 pipeline is not sized to fill.</div>
+    <div style="height:1px;background:#dbe0e6;margin:16px 0 18px;"></div>
+
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid #e4e7eb;border-radius:6px;overflow:hidden;">
+      <div style="padding:18px 16px;border-right:1px solid #e4e7eb;">
+        <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:30px;color:#12263a;line-height:1;">16,800</div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-size:12px;color:#4a5763;margin-top:7px;line-height:1.35;">ABQ metro manufacturing jobs (2025)</div>
+      </div>
+      <div style="padding:18px 16px;border-right:1px solid #e4e7eb;">
+        <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:30px;color:#1d5c94;line-height:1;">700</div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-size:12px;color:#4a5763;margin-top:7px;line-height:1.35;">New Intel Fab 9 jobs<br><span style="color:#98a2ad;">3,500 supported statewide</span></div>
+      </div>
+      <div style="padding:18px 16px;border-right:1px solid #e4e7eb;">
+        <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:30px;color:#1d5c94;line-height:1;">~300</div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-size:12px;color:#4a5763;margin-top:7px;line-height:1.35;">Castelion Project Ranger jobs<br><span style="color:#98a2ad;">~$100k avg salary</span></div>
+      </div>
+      <div style="padding:18px 16px;background:#fdf4f3;">
+        <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:30px;color:#b0453b;line-height:1;"><span style="font-size: 17px; font-weight: 600;">2 of 8</span></div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-size:12px;color:#8f2f27;margin-top:7px;line-height:1.35;font-weight:600;">RioTECH manufacturing-cluster pathways</div>
+      </div>
+    </div>
+
+    <!-- shortage bar -->
+    <div style="margin-top:18px;padding:16px 18px;border:1px solid #e4e7eb;border-radius:6px;">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;">
+        <span style="font-family:'Libre Franklin',sans-serif;font-size:12.5px;font-weight:600;color:#28323b;white-space:nowrap;">Manufacturers unable to fill roles</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#b0453b;font-weight:600;">75% report difficulty</span>
+      </div>
+      <div style="margin-top:9px;height:16px;background:#f0f2f5;border-radius:3px;overflow:hidden;display:flex;">
+        <div style="width:75%;background:#1d5c94;"></div>
+        <div style="width:25%;background:repeating-linear-gradient(45deg,#f6dcd8,#f6dcd8 5px,#fbeceb 5px,#fbeceb 10px);"></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-top:6px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#98a2ad;">
+        <span>Report difficulty filling positions</span><span>Highest of any U.S. sector</span>
+      </div>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#98a2ad;margin-top:12px;letter-spacing:.02em;">Source: BLS Albuquerque MSA series; Intel &amp; NM EDD; Castelion (Jan 2026); ManpowerGroup 2026.</figcaption>
+  </figure>
+
+  <!-- Finding 4 -->
+  <div style="display:flex;gap:16px;margin-top:22px;align-items:baseline;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;color:#1d5c94;line-height:1;flex:none;width:34px;">04</div>
+    <div>
+      <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:18px;color:#12263a;margin:0;">The right program exists, but not at RioTECH</h3>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:8px 0 0;">CNM's Mechatronics program is SACA-certified and was developed in partnership with Intel. (Central New Mexico Community College, <em>Mechatronics</em>; Rio Rancho Observer, "Intel Announces Partnerships"). The program trains students on mechanical systems, electrical systems, electronics, robotics, hydraulics, pneumatics, motor controls, and PLCs. Intel employees take classes in it, and Intel directly hires from the enrolled students. (Central New Mexico Community College, <em>Mechatronics</em>). The advisory committee for the program includes Intel, General Mills, and other local manufacturers. (Rio Rancho Observer, "Intel Announces Partnerships").</p>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">This program is offered at CNM's main campus and the APS Advanced Technology Center, but not at RioTECH. Though RioTECH's CNM dual-credit partnership is designed precisely to provide this kind of access, the Mechatronics program has not been added to its available offerings. (Central New Mexico Community College, <em>RioTECH Campus Programs</em>). Nationally, students take fewer CTE courses in high-wage fields, a systemic pattern documented by Sublett and Griffith. Here in New Mexico, nearly one-third of students are CTE concentrators, and 97% graduate statewide. (New Mexico Public Education Department). In RRPS, the graduation rate for CTE concentrators is 100%. (Rio Rancho Observer, "RRPS Gives an Update"). The pipeline of credentialed workers works; it is simply not pointed at the right programs for our fastest-growing segment.</p>
+    </div>
+  </div>
+
+  <!-- Finding 5 -->
+  <div style="display:flex;gap:16px;margin-top:22px;align-items:baseline;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;color:#1d5c94;line-height:1;flex:none;width:34px;">05</div>
+    <div>
+      <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:18px;color:#12263a;margin:0;">National benchmarks and the window to act</h3>
+      <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:8px 0 0;">The nationwide semiconductor workforce is projected to grow from 345,000 to 460,000 by 2030. (Semiconductor Industry Association and Oxford Economics). This demand, combined with existing workforce trends, would leave 67,000 new jobs at risk of going unfilled. (Semiconductor Industry Association and Oxford Economics). Of those roles, 26,400 are expected to be technician roles requiring certificates or two-year degrees. Students entering RioTECH today will graduate in 2028, directly into Intel and Castelion's peak hiring window. Carruthers et al. found that CTE realignment typically lags labor-market changes by two to three years even under favorable conditions, making the current moment critical for the Board to act.</p>
+    </div>
+  </div>
+
+  <!-- ===== FIGURE 3 — WORKFORCE PROJECTION ===== -->
+  <figure style="margin:24px 0 8px;break-inside:avoid;background:#fbfcfd;border:1px solid #e4e7eb;border-radius:6px;padding:22px 24px 18px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#1d5c94;font-weight:600;">Figure 3 · U.S. semiconductor workforce, 2024–2030</div>
+    <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:17px;line-height:1.3;color:#12263a;margin:5px 0 0;max-width:52ch;">The nation's semiconductor workforce must grow a third by 2030 — but most of the new technician jobs risk going unfilled.</div>
+    <div style="height:1px;background:#dbe0e6;margin:16px 0 20px;"></div>
+
+    <div style="display:flex;align-items:flex-end;gap:56px;height:250px;padding:0 8px;border-bottom:1.5px solid #12263a;">
+      <!-- 2024 bar -->
+      <div style="display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;flex:1;max-width:150px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12263a;margin-bottom:6px;">345k</div>
+        <div style="width:100%;height:186px;background:#12263a;border-radius:3px 3px 0 0;"></div>
+      </div>
+      <!-- 2030 bar (stacked) -->
+      <div style="display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;flex:1;max-width:150px;position:relative;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12263a;margin-bottom:6px;">460k</div>
+        <div style="width:100%;display:flex;flex-direction:column;">
+          <div style="height:26px;background:repeating-linear-gradient(45deg,#c9564b,#c9564b 5px,#b0453b 5px,#b0453b 10px);border-radius:3px 3px 0 0;position:relative;">
+            <div style="position:absolute;left:calc(100% + 10px);top:50%;transform:translateY(-50%);white-space:nowrap;font-family:'Libre Franklin',sans-serif;font-size:11px;color:#b0453b;font-weight:600;">67k at risk of<br>going unfilled</div>
+          </div>
+          <div style="height:36px;background:#3d7a55;"></div>
+          <div style="height:186px;background:#1d5c94;border-radius:0 0 3px 3px;"></div>
+        </div>
+      </div>
+      <div style="flex:1.4;"></div>
+    </div>
+    <div style="display:flex;gap:56px;padding:8px 8px 0;">
+      <div style="flex:1;max-width:150px;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:#7a8894;">2024 · today</div>
+      <div style="flex:1;max-width:150px;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:#7a8894;">2030 · projected</div>
+      <div style="flex:1.4;"></div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-family:'Libre Franklin',sans-serif;font-size:11px;color:#6b7885;">
+      <span style="display:flex;align-items:center;gap:6px;"><span style="width:13px;height:13px;background:#1d5c94;border-radius:2px;display:inline-block;"></span>Existing base</span>
+      <span style="display:flex;align-items:center;gap:6px;"><span style="width:13px;height:13px;background:#3d7a55;border-radius:2px;display:inline-block;"></span>New jobs likely filled</span>
+      <span style="display:flex;align-items:center;gap:6px;"><span style="width:13px;height:13px;background:repeating-linear-gradient(45deg,#c9564b,#c9564b 4px,#b0453b 4px,#b0453b 8px);border-radius:2px;display:inline-block;"></span>New jobs at risk (58%)</span>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#98a2ad;margin-top:12px;letter-spacing:.02em;">Source: Semiconductor Industry Association, <em>Chipping Away</em> (2023). Of the 67k at-risk roles, ~26,400 are technician jobs needing certificates or two-year degrees.</figcaption>
+  </figure>
+
+  <!-- Finding 5, para 2 -->
+  <div style="padding-left:50px;margin-top:20px;">
+    <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:0;">Nationally, Intel demonstrates a willingness to invest directly in deep workforce infrastructure where institutional partnership exists. In Arizona, Intel launched a registered apprenticeship program in July 2024 that features paid employment from day one and offers college credit, backed by the Arizona Commerce Authority and Maricopa Community Colleges. ("Intel Launches Its First US Apprenticeship"). New Mexico, by contrast, has only a CNM Mechatronics program, with no high-school dual-credit pathway available.</p>
+  </div>
+
+  <!-- ===== FIGURE 4 — INTEL INVESTMENT BY STATE ===== -->
+  <figure style="margin:24px 0 8px;break-inside:avoid;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#1d5c94;font-weight:600;">Figure 4 · Intel workforce investment — Arizona vs. New Mexico</div>
+    <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:17px;line-height:1.3;color:#12263a;margin:5px 0 0;max-width:52ch;">Where Intel has an institutional partner, it funds a paid pipeline. New Mexico has the program but not the pathway.</div>
+    <div style="height:1px;background:#dbe0e6;margin:16px 0 18px;"></div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+      <!-- Arizona -->
+      <div style="border:1px solid #cfe0ee;border-radius:6px;overflow:hidden;">
+        <div style="background:#1d5c94;color:#fff;padding:11px 16px;font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:13.5px;">Arizona — deep Intel partnership</div>
+        <div style="padding:14px 16px;font-family:'Libre Franklin',sans-serif;font-size:12.5px;line-height:1.5;color:#39454f;">
+          <div style="display:flex;gap:9px;padding:6px 0;border-bottom:1px solid #eef1f4;"><span style="color:#1d5c94;font-weight:700;">✓</span><span>Registered apprenticeship program launched July 2024</span></div>
+          <div style="display:flex;gap:9px;padding:6px 0;border-bottom:1px solid #eef1f4;"><span style="color:#1d5c94;font-weight:700;">✓</span><span>Paid employment from day one; offers college credit</span></div>
+          <div style="display:flex;gap:9px;padding:6px 0;border-bottom:1px solid #eef1f4;"><span style="color:#1d5c94;font-weight:700;">✓</span><span>Backed by Arizona Commerce Authority + Maricopa Community Colleges</span></div>
+          <div style="display:flex;gap:9px;padding:6px 0;"><span style="color:#1d5c94;font-weight:700;">✓</span><span>Clear community-college-to-employer pipeline</span></div>
+        </div>
+      </div>
+      <!-- New Mexico -->
+      <div style="border:1px solid #e4e7eb;border-radius:6px;overflow:hidden;">
+        <div style="background:#12263a;color:#fff;padding:11px 16px;font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:13.5px;">New Mexico — pipeline not yet built</div>
+        <div style="padding:14px 16px;font-family:'Libre Franklin',sans-serif;font-size:12.5px;line-height:1.5;color:#39454f;">
+          <div style="display:flex;gap:9px;padding:6px 0;border-bottom:1px solid #eef1f4;"><span style="color:#3d7a55;font-weight:700;">✓</span><span>CNM Mechatronics (SACA-certified, Intel-designed) exists</span></div>
+          <div style="display:flex;gap:9px;padding:6px 0;border-bottom:1px solid #eef1f4;"><span style="color:#b0453b;font-weight:700;">✕</span><span style="color:#8f2f27;">No high-school dual-credit pathway for it</span></div>
+          <div style="display:flex;gap:9px;padding:6px 0;border-bottom:1px solid #eef1f4;"><span style="color:#b0453b;font-weight:700;">✕</span><span style="color:#8f2f27;">No registered apprenticeship equivalent</span></div>
+          <div style="display:flex;gap:9px;padding:6px 0;"><span style="color:#b0453b;font-weight:700;">✕</span><span style="color:#8f2f27;">RioTECH infrastructure in place, but pathway not extended</span></div>
+        </div>
+      </div>
+    </div>
+    <figcaption style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#98a2ad;margin-top:12px;letter-spacing:.02em;">Source: Intel Newsroom (July 2024); Arizona Commerce Authority; Maricopa Community Colleges; CNM Mechatronics program.</figcaption>
+  </figure>
+
+  <!-- ============ ANALYSIS / DISCUSSION ============ -->
+  <h2 data-screen-label="Analysis" style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:24px;color:#12263a;margin:40px 0 0;padding-bottom:8px;border-bottom:2px solid #12263a;">Analysis</h2>
+
+  <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;color:#1d5c94;margin:20px 0 0;">Point 1 · RRPS CTE</h3>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:7px 0 0;">The dual-credit mechanism already exists, delivering tuition-free college credit for local high-school students. (Rio Rancho Public Schools). The Transportation Technology Center expansion demonstrates that the mechanism is working and can grow to new focuses in short time frames. As CTE Director Larry Davis has described the department's broader mission:</p>
+
+  <blockquote style="margin:16px 0 0;border-left:3px solid #b0453b;padding:4px 0 4px 18px;">
+    <p style="font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:16.5px;line-height:1.45;color:#12263a;margin:0;">"CTE's job is to provide those experiences for our students. They can make informed decisions for themselves to stay here in Rio Rancho because the demand is here."</p>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.04em;color:#7a8894;margin-top:8px;">— Larry Davis (Rio Rancho Observer, "RRPS Gives an Update")</div>
+  </blockquote>
+
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">An Intel partnership is absent at the high-school level. Historically, CTE programs have aligned with blue-collar work such as plumbing, electrical, and HVAC. These careers are still in demand, but as the economy has advanced, so too have the careers in demand. The presence of trade partnerships and the absence of advanced-manufacturing partnerships suggests pathway development preceded employer engagement rather than following from it — a pattern Carruthers et al. identified as a systemic driver of CTE misalignment nationally.</p>
+
+  <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;color:#1d5c94;margin:18px 0 0;">Point 2 · Metro CTE landscape</h3>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:7px 0 0;">The Intel-designed Mechatronics program at CNM is technically accessible to any metro-area high-school student as a dual-credit course. However, enrollment would be up to the student and would require commuting to CNM's main campus, as the program is not embedded within RioTECH's co-located instruction model. This is a practical barrier that the co-located model was specifically designed to eliminate. (Central New Mexico Community College, "CNM, Rio Rancho Public Schools Celebrate Grand Opening").</p>
+
+  <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;color:#1d5c94;margin:18px 0 0;">Point 3 · Alignment analysis</h3>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:7px 0 0;">Intel's behavior is more instructive than any qualitative data. A company builds a registered apprenticeship program and holds a MEGA Hiring Event because the local workforce pipeline has failed or is near failing. Intel is building around a broken pipeline rather than waiting for it to self-correct. Its work has been at the community-college level; it has not been asked to extend it to the high-school level.</p>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">As Finding 3 documents, the shortage of credentialed workers is a combination of a pipeline gap and a decades-long decline in employer training investment. Field observation conducted through Redzone manufacturing-platform implementations across multiple facilities confirms this at the facility level. Plants that embed structured onboarding through dedicated buddy and mentor systems absorb entry-level hires more successfully than those expecting technician-ready performance from new hires on day one. Redzone documents outcomes including a 35% reduction in employee turnover. (Redzone, "LMS for Manufacturing Software").</p>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">The CNM Mechatronics program exists because Intel co-invested in its design. RioTECH currently lacks that co-investment relationship. A formal employer MOU changes the relationship from consumption to co-investment. (Balogh; Redzone, "LMS for Manufacturing Software"; Rio Rancho Observer, "Intel Announces Partnerships").</p>
+
+  <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;color:#1d5c94;margin:18px 0 0;">Point 4 · National benchmarks</h3>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:7px 0 0;">Carruthers et al. demonstrate several salient points. First, metro areas with high manufacturing demand do not necessarily provide more manufacturing CTE than metro areas without it (Carruthers et al., table 6); the typical demand-signal pattern does not hold here. Second, they find that even when responsive, the market lags the demand by two to three years (Carruthers et al., table 5). Intel and Castelion's combined expansion hiring will peak between 2026 and 2030 based on announced project timelines. (New Mexico Economic Development Department, "Intel Fab 9 Expansion"; "Castelion Breaks Ground"). Shifting the alignment of high-school CTE programs now would close the gap meaningfully by that period.</p>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">Chandler Unified School District in Chandler, Arizona moved from concept to its first semiconductor CTE cohort in under two years — and started with less infrastructure than exists at RioTECH, with no pre-existing community-college partnership or dual-credit options. The curriculum built at Chandler was explicitly designed to be modular and adoptable by other districts. (GovTech). The conditions at RioTECH are more favorable than Chandler's, and the timeline to a first cohort could be shorter, aligning with demand.</p>
+
+  <h3 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;color:#1d5c94;margin:18px 0 0;">Point 5 · Gaps and opportunities</h3>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:7px 0 0;">Three credential areas are in demand from advanced-manufacturing organizations in the Rio Rancho metropolitan area: mechatronics and industrial automation; CNC machine-tool operations; and semiconductor processing and cleanroom protocols. While any student can technically enroll in CNM Mechatronics as a standalone dual-credit course, practical barriers remain. The gap is not the program's existence itself — it is having structured, on-site access at the high-school level that removes friction from the pathway.</p>
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.6;color:#39454f;margin:12px 0 0;">New Mexico's FY27-approved CTE curriculum framework already includes Advanced Manufacturing as a career cluster, with Production &amp; Automation, Industrial Machinery, and Robotics as sub-clusters — directly aligned with Intel and Castelion technician requirements. (New Mexico Public Education Department, <em>FY27 CTE Approved Career Clusters</em>). None of these are active at RioTECH. The Board is not being asked to build something new, find new funding, or recruit new employers — only to prioritize and implement the curriculum for RioTECH students.</p>
+
+  <!-- ============ CONCLUSIONS & RECOMMENDATIONS ============ -->
+  <h2 data-screen-label="Conclusions" style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:24px;color:#12263a;margin:40px 0 0;padding-bottom:8px;border-bottom:2px solid #12263a;">Conclusions &amp; recommendations</h2>
+
+  <p style="font-family:'Libre Franklin',sans-serif;font-size:14.5px;line-height:1.62;color:#39454f;margin:18px 0 0;">To what extent do RioTECH's current CTE pathways align with local advanced-manufacturing demand? As Figure 1 demonstrates, partial at best — and absent in some of the areas most in demand over the next decade. Only two of the eight pathways have meaningful adjacency to Intel's internship requirements, and none of the credentials necessary for a technician role — mechatronics, industrial automation, and machine-tool technology — are accessible to RioTECH students on-site. The program exists at CNM, funded by Intel, and the state has already approved it in the FY27 curriculum framework. The gap is not a program gap, a funding gap, or an employer gap. It is strictly one of implementation and prioritization.</p>
+
+  <!-- Recommendation 1 -->
+  <div style="display:flex;gap:14px;margin-top:22px;align-items:flex-start;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#fff;background:#1d5c94;line-height:1;flex:none;padding:6px 8px;border-radius:3px;">R1</div>
+    <div>
+      <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;line-height:1.35;color:#12263a;">Add CNM Mechatronics and Engineering Technician to RioTECH's on-site dual-credit pathway offerings.</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:13px;line-height:1.5;color:#6b7885;margin-top:5px;">The dual-credit mechanism and the program already exist; embedding them on-site removes the commuting barrier that keeps students out today.</div>
+    </div>
+  </div>
+
+  <!-- Recommendation 2 -->
+  <div style="display:flex;gap:14px;margin-top:16px;align-items:flex-start;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#fff;background:#3d7a55;line-height:1;flex:none;padding:6px 8px;border-radius:3px;">R2</div>
+    <div>
+      <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;line-height:1.35;color:#12263a;">Initiate a formal employer advisory MOU with Intel, Castelion, and other manufacturers.</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:13px;line-height:1.5;color:#6b7885;margin-top:5px;">Modeled on Intel's Arizona registered apprenticeship and the Chandler Unified / University of Arizona agreement, with explicit provisions for co-designed curriculum, equipment access, and an internship-to-hire pathway.</div>
+    </div>
+  </div>
+
+  <!-- Recommendation 3 -->
+  <div style="display:flex;gap:14px;margin-top:16px;align-items:flex-start;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#fff;background:#12263a;line-height:1;flex:none;padding:6px 8px;border-radius:3px;">R3</div>
+    <div>
+      <div style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:16px;line-height:1.35;color:#12263a;">Publish program-level CTE enrollment and completer data by pathway, annually.</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:13px;line-height:1.5;color:#6b7885;margin-top:5px;">Directs the district to make program success measurable, so the Board and the public can track alignment over time.</div>
+    </div>
+  </div>
+
+  <!-- closing call to action -->
+  <div style="margin:24px 0 0;border-left:3px solid #b0453b;background:#fdf4f3;padding:16px 20px;border-radius:0 4px 4px 0;break-inside:avoid;">
+    <p style="font-family:'Source Serif 4',Georgia,serif;font-size:16.5px;line-height:1.5;color:#12263a;margin:0;">Students entering RioTECH this year will graduate during the 2028–2030 peak of Intel and Castelion's hiring window. Intel has already identified the gap and partnered with CNM on an advanced-manufacturing program; the state has approved the pathway to add advanced manufacturing to the CTE program. <strong>The Board should activate that program before Intel builds external programs to support its growing demand.</strong></p>
+  </div>
+
+  <!-- ============ DATA NOTES ============ -->
+  <h2 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:20px;color:#12263a;margin:38px 0 0;padding-bottom:7px;border-bottom:1px solid #dbe0e6;">Data notes</h2>
+  <ul style="font-family:'Libre Franklin',sans-serif;font-size:12.5px;line-height:1.55;color:#6b7885;margin:14px 0 0;padding-left:20px;">
+    <li style="margin-bottom:7px;">RRPS does not publish program-level enrollment or completer counts by pathway — district manufacturing-cluster numbers should be obtained via NM PED / STARS before finalizing pathway decisions.</li>
+    <li style="margin-bottom:7px;">Intel and Castelion job-posting data was collected spring/summer 2026 — credential requirements may shift as the expansions mature.</li>
+    <li style="margin-bottom:7px;">Employer-reported shortage figures (ManpowerGroup 75%; Pambianchi quote) reflect self-reported data — interpreted alongside Cappelli as evidence of both a real credential gap and a decades-long decline in employer training investment.</li>
+    <li>Professional field observation reflects food, beverage, and industrial manufacturing facilities implementing Redzone's connected-workforce platform — not semiconductor specifically; semiconductor technician requirements are supplemented by Intel's public documentation.</li>
+  </ul>
+
+  <!-- ============ WORKS CITED ============ -->
+  <h2 data-screen-label="Works Cited" style="break-before:page;font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:24px;color:#12263a;margin:0 0 0;padding-top:6px;padding-bottom:8px;border-bottom:2px solid #12263a;">Works Cited</h2>
+
+  <div style="font-family:'Libre Franklin',sans-serif;font-size:12.5px;line-height:1.55;color:#28323b;margin-top:18px;overflow-wrap:anywhere;">
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Balogh, Ashley. Professional Field Observation. Manufacturing Facilities, Multiple States, Jan. 2024–present.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Bureau of Labor Statistics. <em>Albuquerque MSA Manufacturing Employment Series</em>. U.S. Department of Labor, 2025, fred.stlouisfed.org/series/SMU35107403000000001A.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Cappelli, Peter. "Skill Gaps, Skill Shortages, and Skill Mismatches: Evidence and Arguments for the United States." <em>ILR Review</em>, vol. 68, no. 2, 2015, pp. 251–290, doi:10.1177/0019793914564961.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Carruthers, Celeste K., et al. "Career and Technical Education Alignment Across Five States." <em>AERA Open</em>, vol. 10, 2024, doi:10.1177/23328584241276504.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Central New Mexico Community College. "CNM, Rio Rancho Public Schools Celebrate Grand Opening of RioTECH." <em>CNM Newsroom</em>, Apr. 2025, www.cnm.edu/news/cnm-rio-rancho-public-schools-celebrate-grand-opening-of-riotech-2013-a-new-career-technical-education-high-school.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Central New Mexico Community College. "CNM, Rio Rancho Public Schools Partner on State-of-the-Art Transportation Technology Center." <em>CNM Newsroom</em>, 22 May 2025, www.cnm.edu/news/cnm-rio-rancho-public-schools-partner-on-state-of-the-art-transportation-technology-center.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Central New Mexico Community College. "Industries Across New Mexico Excited to Hire Graduates from CNM's New Mechatronics Program." <em>CNM Newsroom</em>, 7 Feb. 2023, www.cnm.edu/news/industries-across-new-mexico-excited-to-hire-graduates-from-cnm2019s-new-mechatronics-program.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Central New Mexico Community College. <em>Mechatronics/Industrial Automation Technology Program</em>. CNM, 2025, www.cnm.edu/programs/programs-a-z/mechatronics.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Central New Mexico Community College. <em>RioTECH Campus Programs</em>. CNM, 2025, www.cnm.edu/locations/riotech.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Georgetown University Center on Education and the Workforce. <em>Upskilling and Downsizing in American Manufacturing</em>. Georgetown University, 2019, cew.georgetown.edu/cew-reports/manufacturing2019.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">GovTech. "Arizona High School Launches Nation's First Semiconductor Manufacturing CTE Program." <em>GovTech</em>, Dec. 2025, www.govtech.com.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Intel Corporation. <em>New Mexico Manufacturing Technician Internship</em>. Intel Careers, Job Posting JR0284246, 2026, intel.wd1.myworkdayjobs.com/en-US/External/job/New-Mexico-Manufacturing-Technician-Internship_JR0284246.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">"Intel Launches Its First US Apprenticeship for Manufacturing Facility Technicians." <em>Intel Newsroom</em>, 15 July 2024, newsroom.intel.com/corporate/intels-first-us-apprenticeship-for-manufacturing-technicians.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">KRQE News 13. "Intel Looks to Hire Manufacturing Technicians at Rio Rancho Facility." <em>KRQE</em>, July 2025, www.krqe.com/job-resources/intel-looks-to-hire-manufacturing-technicians-at-rio-rancho-facility.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">ManpowerGroup. <em>2026 Talent Shortage Survey</em>. ManpowerGroup, 2026, go.manpowergroup.com/talent-shortage.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">"New Mexico Community College, School District Partner to Expand CTE High School Offerings with Transportation Technology Center." <em>PRNewswire</em>, 23 May 2025, www.prnewswire.com/news-releases/new-mexico-community-college-school-district-partner-to-expand-cte-high-school-offerings-with-transportation-technology-center-302464472.html.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">New Mexico Economic Development Department. "Castelion Breaks Ground on Project Ranger in Rio Rancho, Creating 300 High-Paying Jobs." <em>NM EDD</em>, Jan. 2026, edd.newmexico.gov/pr/castelion-breaks-ground-on-project-ranger-in-rio-rancho-creating-300-high-paying-jobs.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">New Mexico Economic Development Department. "Intel Fab 9 Expansion Announcement." <em>NM EDD</em>, www.edd.newmexico.gov.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">New Mexico Economic Development Department. "New Mexico Ranks High in Manufacturing Growth: 6th in Employment, 5th in Wage." <em>NM EDD</em>, Oct. 2025, edd.newmexico.gov/pr/new-mexico-ranks-high-in-manufacturing-growth-6th-in-employment-5th-in-wage.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">New Mexico Public Education Department. <em>FY27 CTE Approved Career Clusters and Programs of Study</em>. State of New Mexico, 2026, web.ped.nm.gov/wp-content/uploads/2026/06/CTE-Approved-Programs-of-Study_FY27_6.23.26.xlsx.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">nm.news. "National Labor Leader Praises RioTECH as a Blueprint for Collaborative CTE Education." nm.news, 19 May 2026, nm.news/2026/05/19/rio-tech-tour/.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Redzone. "Enrich Manufacturing Training with Redzone Learning Software." <em>Redzone</em>, www.rzsoftware.com/product/learning.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Redzone. "LMS for Manufacturing Software." <em>Redzone</em>, www.rzsoftware.com/our-approach/learning.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Rio Rancho Observer. "Intel Announces Partnerships with CNM on New Programs." <em>Rio Rancho Observer</em>, 21 Feb. 2023, www.rrobserver.com/news/intel-announces-partnerships-with-cnm-on-new-programs/255647.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Rio Rancho Observer. "RRPS Gives an Update on Rio Tech." <em>Rio Rancho Observer</em>, 15 Aug. 2024, www.rrobserver.com/news/education/rrps-gives-an-update-on-rio-tech/article_ebcf203e-55b8-11ef-a513-572f2dfc1380.html.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Rio Rancho Public Schools. <em>RioTECH Career and Technical Education</em>. RRPS, 2025, riotech.rrps.net.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Semiconductor Industry Association and Oxford Economics. <em>Chipping Away: Assessing and Addressing the Labor Market Gap Facing the U.S. Semiconductor Industry</em>. SIA, July 2023, www.semiconductors.org/chipping-away-assessing-and-addressing-the-labor-market-gap-facing-the-u-s-semiconductor-industry.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0 0 11px;">Sublett, Cameron, and David Griffith. <em>How Aligned Is Career and Technical Education to Local Labor Markets?</em> Thomas B. Fordham Institute, 2019, fordhaminstitute.org/national/research/how-aligned-career-and-technical-education-local-labor-markets.</p>
+
+    <p style="text-indent:-22px;padding-left:22px;margin:0;">Workcred. <em>Examining the Return on Investment of Manufacturing Credentials</em>. American National Standards Institute, July 2023, share.ansi.org/wc/Shared%20Documents/Workcred-Reports/Manufacturing-Study/Examining-the-Return-on-Investment-of-Manufacturing-Credentials.pdf.</p>
+  </div>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;showPrompts&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Draft&quot;, &quot;label&quot;: &quot;Show draft prompts&quot;},
+  &quot;docStatus&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;Draft for Board review&quot;, &quot;options&quot;: [&quot;Draft for Board review&quot;, &quot;Confidential — internal&quot;, &quot;Final&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Draft&quot;, &quot;label&quot;: &quot;Document status&quot;},
+  &quot;submissionDate&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;[Submission date]&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Title page&quot;, &quot;label&quot;: &quot;Submission date&quot;}
+}">
+class Component extends DCLogic {
+  renderVals() {
+    const showPrompts = this.props.showPrompts ?? true;
+    const status = this.props.docStatus ?? "Draft for Board review";
+    return {
+      promptDisplay: showPrompts ? "block" : "none",
+      statusLabel: status,
+      submissionDate: this.props.submissionDate ?? "[Submission date]",
+    };
+  }
+}
+</script>
+</body>
+</html>

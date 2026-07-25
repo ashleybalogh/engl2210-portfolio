@@ -1,0 +1,92 @@
+# CTE–Manufacturing Workforce Alignment in the Rio Rancho & Albuquerque Metro: An Analysis for the RRPS Board of Education
+
+## TL;DR
+- **RRPS career-technical education is well-built but structurally misaligned with advanced-manufacturing demand: the district's flagship CTE high school, RioTECH, offers eight pathways — all in construction trades, automotive, and IT — and not one in semiconductor processing, machining, mechatronics/industrial automation, or electronics, which are precisely the technician skills Intel and Castelion hire for.** The pipeline is therefore both misaligned (wrong fields) and insufficient in capacity (too few seats) for the ~16,800-job metro manufacturing sector.
+- The demand signal is unambiguous and local: Intel's $3.5B Fab 9 advanced-packaging plant created 700 new jobs, and Castelion's Project Ranger will create approximately 300 manufacturing jobs averaging $100,000/year on a $220 million private investment (raised from an initial $150M), with an estimated $650 million in 10-year economic impact — while a documented New Mexico talent shortage (≈55 workers per 100 open jobs) and a global hiring crunch (ManpowerGroup's Q1 2024 survey of 40,077 employers across 41 countries found 75% report difficulty filling roles; the U.S. figure was 70%) leave roles unfilled. Intel's own entry-technician postings ask for credentials (mechatronics, machine tool, industrial automation) that no RRPS pathway currently produces.
+- The metro's actual advanced-manufacturing training capacity sits almost entirely at the postsecondary level (CNM's Mechatronics and Engineering Technician programs), not in K-12; the clearest model for closing the gap is Chandler, Arizona's Hamilton High semiconductor CTE program — launched fall 2025 with more than 50 students via a May 8, 2025 MOU with the University of Arizona, partnering Intel, the East Valley Institute of Technology, and Rio Salado College — a template RRPS could replicate but currently does not have.
+
+## Key Findings
+
+**1. What RRPS actually offers.** RRPS operates CTE across 17 career clusters and 20-plus programs, and in 2025 opened RioTECH (the Rio Technical Education and Career Hub), a $55 million, 70,000-sq-ft CTE high school for grades 10-12 built in partnership with Central New Mexico Community College (CNM). RioTECH's eight pathways are: Automotive Technology, Computer Information Systems (Networking), Digital Media, Plumbing & Gas Fitting, Residential Carpentry, Residential HVAC, Residential Wiring, and Welding. The traditional comprehensive high schools (Rio Rancho HS, Cleveland HS) also host a Project Lead the Way (PLTW) engineering pathway. RioTECH currently serves roughly 150 students and is designed to scale to 250 (and toward 300 with adult learners).
+
+**2. The alignment gap is specific and documentable.** Of RioTECH's eight pathways, none is a manufacturing-cluster program in the senses that matter to the metro's anchor employers. Intel's Rio Rancho entry-level "studentship"/Manufacturing Technician postings explicitly seek candidates "pursuing an AAS Degree or certification in Automotive Technology, Aviation Technology, Electrical Trades, Heating/Ventilation/AC/Refrigeration, Industrial Automation Technology (Mechatronics), Machine Tool Technology or related field." RioTECH covers two or three of those adjacencies (automotive, HVAC, electrical/residential wiring) but offers no mechatronics, industrial automation, machine-tool/CNC, or semiconductor pathway. Welding is the single closest hard-manufacturing skill and is genuinely relevant to Castelion's rocket-motor assembly work.
+
+**3. Demand is large, local, growing, and unmet.** The Albuquerque MSA manufacturing sector employs ~16,800 (2025); New Mexico ranked 6th nationally in manufacturing job growth (Aug 2024-Aug 2025) and 5th in manufacturing wage growth (+5.7% YoY, Q1 2024-Q1 2025, vs. 3% nationally). Intel invested $3.5B in Fab 9 (opened Jan 2024), creating 700 permanent jobs and supporting 3,500 statewide; Castelion broke ground (Jan 2026) on Project Ranger, a 1,000-acre, 300+ job campus. Intel held a "MEGA Hiring Event" (July 2025) specifically to recruit manufacturing technicians, in collaboration with NM Workforce Solutions and EDD — a clear signal that local supply is short.
+
+**4. New Mexico's CTE pipeline is strong on completion but thin on manufacturing.** Statewide, New Mexico has 22,210 high-school CTE concentrators out of 69,888 total secondary CTE enrollment (Advance CTE/Perkins data); CTE-concentrator graduation rates exceed 97% statewide, and RRPS reports a 100% CTE-concentrator graduation rate. But manufacturing is not a top-three secondary cluster nationally or in New Mexico (the national top three in 2023-24 were Health Science; Agriculture, Food & Natural Resources; and Business Management & Administration), and the state's most-funded CTE concentrations are architecture/construction, manufacturing, IT, and health sciences. The advanced-manufacturing training that does exist sits at CNM: Mechatronics (aligned to SACA standards, built "in response to industry demand" for employers like Intel and Sandia), Engineering Technician, and a one-/two-term Mechatronics certificate Intel itself cites as a NM workforce partner program.
+
+**5. National benchmarks and best practice.** Perkins V requires that funded programs of study "align with industry needs" and be informed by a biennial Comprehensive Local Needs Assessment (CLNA). The Semiconductor Industry Association/Oxford Economics study *Chipping Away* (July 25, 2023) projects the U.S. semiconductor workforce will grow "by nearly 115,000 jobs by 2030, from approximately 345,000 jobs today to approximately 460,000," with "roughly 67,000 — or 58% of projected new jobs (and 80% of projected new technical jobs) — risk going unfilled"; 39% (≈26,400) are technician roles requiring certificates or two-year degrees. The standout K-12 model is Chandler, Arizona's Hamilton High School, which in fall 2025 launched the nation's first standalone high-school semiconductor manufacturing CTE program.
+
+## Quantitative Data for Graphics
+
+**Table 1 — RioTECH pathways vs. anchor-employer technician demand (alignment matrix)**
+
+| RioTECH pathway (2025-26) | Aligns to Intel technician hiring? | Aligns to Castelion? |
+|---|---|---|
+| Automotive Technology | Partial (named adjacency) | Low |
+| Computer Information Systems (Networking) | Low | Low |
+| Digital Media | No | No |
+| Plumbing & Gas Fitting | Partial (facilities) | Partial |
+| Residential Carpentry | No | Low |
+| Residential HVAC | Yes (named credential) | Partial |
+| Residential Wiring / Electrical | Yes (electrical trades) | Partial |
+| Welding | Partial (fabrication) | Yes (rocket-motor assembly) |
+| **Mechatronics / Industrial Automation** | **Named credential — NOT OFFERED** | High — not offered |
+| **Machine Tool / CNC** | **Named credential — NOT OFFERED** | High — not offered |
+| **Semiconductor processing / cleanroom** | **Core demand — NOT OFFERED** | n/a |
+
+**Table 2 — Demand vs. supply snapshot**
+
+| Metric | Value | Source |
+|---|---|---|
+| Albuquerque MSA manufacturing employment (2025) | ~16,800 | Prior research / BLS |
+| Intel Fab 9 new permanent jobs | 700 (3,500 supported statewide) | Intel / NM EDD |
+| Castelion Project Ranger jobs | ~300 (~$100k avg) | Castelion, Jan 2026 |
+| Intel manufacturing-technician starting pay | $26/hour | Intel Careers |
+| NM high-school CTE concentrators (all clusters) | 22,210 | Advance CTE/Perkins |
+| NM total secondary CTE enrollment | 69,888 | Advance CTE/Perkins |
+| RioTECH manufacturing-cluster pathways | 0 of 8 | RRPS/CNM |
+| U.S. semiconductor jobs at risk of going unfilled by 2030 | ~67,000 (58% of new jobs) | SIA/Oxford Economics |
+
+## Details
+
+### Research Question 1 — RRPS CTE: what exists
+RRPS's CTE leadership is established (Director Larry Davis; Program Coordinator Michael LiRosi; plus a Career Pathway Coordinator). The district frames CTE around 17 clusters and 20-plus programs. Its signature investment is RioTECH, opened April 2025, financed by a $55 million package (2019 RRPS bond plus a CNM partnership). RioTECH's design is genuinely innovative — it co-locates high-school instruction and tuition-free CNM dual-credit classes on one 23-acre campus, lets students graduate with industry credentials/certificates or an associate degree, and emphasizes cross-trade collaboration (carpentry students built the wiring lab's training frames; welding students fabricated steel components). In its first year, five RioTECH students qualified for the national SkillsUSA competition. A Transportation Technology Center (automotive, EV, intro diesel) opens Fall 2026, growing capacity toward 300 students including adult learners.
+
+**Employer partnerships:** RRPS/RioTECH has a documented partnership with TLC Plumbing, Heating & Cooling and Leadership Sandoval (an HVAC refrigerated-air conversion project) and a deep institutional partnership with CNM. There is no publicly documented formal RRPS pathway partnership with Intel, Castelion, or General Mills analogous to Chandler's Intel/UArizona arrangement. This is a notable gap given that the NM CTE Statewide Advisory Board met at the RioTECH campus in April 2026.
+
+**Data limitation:** RRPS does not publicly post program-level CTE enrollment or completer counts. District-specific manufacturing-cluster concentrator/completer numbers are not in public sources and would require a NM STARS/NMPED data request. This absence of granular, public outcome data is itself a finding the Board should note.
+
+### Research Question 2 — Metro CTE landscape
+Albuquerque Public Schools (APS) organizes CTE around the modernized National Career Clusters Framework, including an Advanced Manufacturing cluster with Engineering and Robotics sub-clusters, and has invested in work-based learning via NMPED Innovation Zone grants (received 2023-24 and 2024-25). APS's Career Enrichment Center runs Engineering, Computer Technology, and Trades pathways with paid internships. CNM — the metro's postsecondary CTE anchor since 1965 — runs the region's only deep advanced-manufacturing training: Mechatronics/Industrial Automation Technology, Engineering Technician (semiconductors, solar cells, small-materials), and an EV Technology program billed as the only one in New Mexico. The clear structural pattern: the metro's advanced-manufacturing skill-building is concentrated at the community-college level, with high-school CTE skewing toward trades, IT, and health.
+
+### Research Question 3 — Alignment analysis
+The skills/credentials local manufacturers name:
+- **Intel (technicians):** mechanical/electrical troubleshooting, PLCs/controls, vacuum and abatement systems, chemical/gas handling, cleanroom protocols, blueprint reading, data-driven problem solving; entry pathways via AAS/certificate in mechatronics, machine tool, industrial automation, electrical trades, or HVAC. Pay starts at $26/hour for manufacturing technicians.
+- **Castelion (Project Ranger):** solid rocket-motor production, static testing, component assembly — implying machining, welding/fabrication, composites, and quality/traceability skills.
+- **Sector-wide:** NM Workforce Solutions/EDD jointly run hiring and upskilling efforts; the Job Training Incentive Program funds employer-based upskilling.
+
+Against this, RRPS/RioTECH aligns on electrical, HVAC, automotive, and welding — real but partial overlaps — and does not offer mechatronics, CNC/machining, industrial maintenance, or semiconductor processing. CNM fills part of the gap, and RioTECH's CNM dual-credit structure is the mechanism that could deliver those CNM programs to high schoolers, but the specific advanced-manufacturing CNM programs (Mechatronics, Engineering Technician) are not currently among the eight RioTECH pathways. The clearest documented employer statement of pipeline strain is Intel's MEGA Hiring Event and its national position that "there is a very small pool of trained applicants with this specific skill set," which prompted Intel to launch registered apprenticeships and community-college partnerships (including New Mexico's Mechatronics certificate).
+
+### Research Question 4 — National benchmarks
+Perkins V (reauthorized 2018; FY24 Basic State Grant $1.44B; NM FY25 allocation ~$10.5M) ties funding to programs of study that "align with industry needs," verified through the biennial CLNA. New Mexico supplements Perkins with sizable state "Next Gen CTE" appropriations ($40M in 2024; ~$45M in FY25). National research (CRS, Fordham Institute) finds CTE concentration modestly improves graduation, employment, and earnings; CRS also notes manufacturing clusters are "resource-intensive" to offer, which helps explain their scarcity. The SIA/Oxford Economics projections quantify the technician-pipeline shortfall the metro is exposed to: of ~67,000 at-risk semiconductor jobs nationally by 2030, ~39% (≈26,400) are technician roles needing certificates or two-year degrees — exactly the tier high-school CTE-to-CNM pathways are built to feed.
+
+### Research Question 5 — Gaps and opportunities
+**Skill areas with no current RRPS/metro K-12 pathway:** semiconductor processing/cleanroom technician; mechatronics/industrial automation; CNC/machine-tool technology; industrial maintenance; electronics/SMT. **Comparable-city model RRPS lacks:** Chandler Unified's Hamilton High standalone semiconductor program. Per coordinator Janet Hartkopf, the program drew backing from 25 companies after she "visited over 50 companies, just in Chandler alone" — including Arm, Cactus Materials, Cirrus Logic, Edwards Vacuum, Intel, Lawrence Semiconductor, NXP, Microchip Technology, and Teradyne — and was deliberately built so that, in Hartkopf's words, "we wanted to make it modular, flexible, so that any district can scaffold it to what they need." **Federal/state funding RRPS may be under-using:** Perkins V CLNA-driven program expansion, CHIPS Act workforce provisions, NM Job Training Incentive Program, and NextGen CTE — all available levers for standing up a semiconductor/mechatronics pathway.
+
+## Recommendations
+
+1. **Stand up an advanced-manufacturing pathway at RioTECH within 12-18 months by importing CNM's existing Mechatronics and Engineering Technician programs into the dual-credit menu.** The infrastructure (CNM partnership, labs, dual-credit mechanism) already exists; this is the lowest-cost, fastest move. Benchmark to change the plan: if CNM cannot dedicate instructors, pivot to a shared regional model with APS.
+2. **Build a formal Intel + Castelion advisory partnership modeled on Chandler/UArizona.** Co-design curriculum, secure equipment donations, and create internship-to-hire pipelines. Threshold: target a signed MOU and an industry advisory panel before the next biennial CLNA.
+3. **Pilot a semiconductor-technician exploratory course** — Chandler's modular curriculum was explicitly designed to be adopted by other districts — plus a mechatronics/CNC track, prioritizing the credentials Intel names in its postings (SACA, machine-tool, industrial automation).
+4. **Publish program-level CTE enrollment and completer data** so the Board and public can track alignment over time. The current absence of public RRPS manufacturing-cluster data is a governance gap.
+5. **Use the next Perkins CLNA to formally document the manufacturing misalignment** and redirect Perkins/NextGen funds accordingly; pursue CHIPS-related workforce dollars while available.
+
+Staged benchmarks that would change these recommendations: if metro semiconductor demand contracts (e.g., Intel's 2024-announced layoffs materially hit New Mexico) or if CNM scales its own high-school dual-credit mechatronics access independently, RRPS could de-prioritize a standalone build and instead expand referral/articulation. Absent those signals, the data support building the pathway.
+
+## Caveats
+- RRPS does not publish program-level CTE enrollment/completer counts; district manufacturing-cluster numbers are unavailable publicly and should be obtained via NMPED/STARS before finalizing program decisions.
+- The New Mexico manufacturing-cluster secondary-concentrator count specifically could not be extracted from the federal PCRN tool (JavaScript-gated); statewide all-cluster figures (22,210 concentrators; 69,888 total secondary enrollment) are used as the best available proxy.
+- The "~16,800" MSA manufacturing employment and the talent-shortage percentages derive from prior research and a global ManpowerGroup survey (75% global / 70% U.S.), not a New Mexico-specific survey; the NM-specific shortage is better evidenced by the "~55 workers per 100 open jobs" figure and State of the Workforce data.
+- Intel's August 2024 announcement of 15%+ company-wide layoffs created uncertainty about New Mexico operations; demand projections should be treated as current-state, not guaranteed.
+- Some metro semiconductor-employment figures (e.g., 4,200-4,500 direct jobs; Intel ~1,900) come from a recruiting-firm blog and are indicative only; FRED/BLS MSA manufacturing series are the more reliable employment source. Castelion's investment figure was reported variously as $150M (initial) and $220M (total private investment); the $220M total is used here.

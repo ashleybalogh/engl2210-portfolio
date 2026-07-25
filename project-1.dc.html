@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{background:#F6F3EC;color:#161514;font-family:'IBM Plex Sans',sans-serif;-webkit-font-smoothing:antialiased;}
+  a{color:#B4531F;text-decoration:none;}
+  a:hover{color:#8A3D14;}
+  ::selection{background:#B4531F;color:#F6F3EC;}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column;">
+
+  <header style="position:sticky;top:0;z-index:50;background:rgba(246,243,236,0.88);backdrop-filter:blur(8px);border-bottom:1px solid rgba(22,21,20,0.14);">
+    <div style="max-width:1080px;margin:0 auto;padding:18px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
+      <a href="index.dc.html" style="display:flex;flex-direction:column;gap:2px;color:#161514;">
+        <span style="font-family:'IBM Plex Serif',serif;font-size:20px;font-weight:600;letter-spacing:-0.01em;">Ashley Balogh</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.18em;text-transform:uppercase;color:#6B6660;">English 2210 · Portfolio</span>
+      </a>
+      <nav style="display:flex;align-items:center;gap:26px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;">
+        <a href="index.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;">Home</a>
+        <a href="project-1.dc.html" style="color:#161514;border-bottom:2px solid #B4531F;padding-bottom:3px;">Project 1</a>
+        <a href="project-2.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;">Project 2</a>
+        <a href="project-3.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;">Project 3</a>
+      </nav>
+    </div>
+  </header>
+
+  <main style="flex:1;">
+    <!-- TITLE -->
+    <section style="max-width:1080px;margin:0 auto;padding:80px 32px 40px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#B4531F;margin-bottom:22px;">Project One · SLOs 1, 2 &amp; 4</div>
+      <h1 style="font-family:'IBM Plex Serif',serif;font-weight:500;font-size:clamp(34px,5.4vw,60px);line-height:1.04;letter-spacing:-0.02em;margin:0 0 24px;max-width:18ch;">The Hotel-Room Workout</h1>
+      <p style="font-size:18px;line-height:1.6;max-width:60ch;color:#3A3630;margin:0;">A multimodal instructional video built on one premise: anyone can train anywhere, with no equipment and no gym. Below is the video, followed by a reflection on the three learning outcomes it demonstrates.</p>
+    </section>
+
+    <!-- VIDEO -->
+    <section style="max-width:1080px;margin:0 auto;padding:8px 32px 24px;">
+      <div style="position:relative;width:100%;aspect-ratio:16/9;background:#161514;border:1px solid rgba(22,21,20,0.16);overflow:hidden;">
+        <iframe src="https://www.youtube-nocookie.com/embed/1OvyOfZmSpw?rel=0&modestbranding=1" title="The Hotel-Room Workout" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6B6660;margin-top:12px;">Instructional Video · YouTube</div>
+    </section>
+
+    <!-- SLOs -->
+    <section style="max-width:1080px;margin:0 auto;padding:48px 32px 90px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#6B6660;border-top:1px solid rgba(22,21,20,0.16);padding-top:20px;margin-bottom:44px;">Reflection — Student Learning Outcomes</div>
+
+      <article style="display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:32px;margin-bottom:56px;align-items:start;">
+        <div>
+          <div style="font-family:'IBM Plex Serif',serif;font-size:40px;font-weight:500;color:#B4531F;line-height:1;">SLO&nbsp;1</div>
+          <h2 style="font-family:'IBM Plex Serif',serif;font-weight:600;font-size:22px;line-height:1.2;margin:12px 0 6px;">Project Planning</h2>
+          <p style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:1.5;letter-spacing:0.04em;color:#6B6660;margin:0;">Planning, researching, and composing technical documents as a lifecycle process, in teams and individually.</p>
+        </div>
+        <div style="font-size:16px;line-height:1.68;color:#2A2620;">
+          <p style="margin:0 0 16px;">Project planning as a learning outcome describes the full lifecycle of producing a document — from the ideation stage through researching, outlining, drafting, revising, and finalizing.</p>
+          <p style="margin:0 0 16px;">I use project planning extensively in my professional work. Running a manufacturing company and consulting for manufacturers requires that I scope every project before I begin. That ensures I understand the job to be done, that the intended audience — in my case, the customer — agrees on that job, and that the final deliverable meets their expectations.</p>
+          <p style="margin:0;">For this project, I ideated topics, excluded the ones I couldn't demonstrate easily in a hotel or while traveling, and then sketched out what I would show.</p>
+        </div>
+      </article>
+
+      <article style="display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:32px;margin-bottom:56px;align-items:start;">
+        <div>
+          <div style="font-family:'IBM Plex Serif',serif;font-size:40px;font-weight:500;color:#B4531F;line-height:1;">SLO&nbsp;2</div>
+          <h2 style="font-family:'IBM Plex Serif',serif;font-weight:600;font-size:22px;line-height:1.2;margin:12px 0 6px;">Project Analysis</h2>
+          <p style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:1.5;letter-spacing:0.04em;color:#6B6660;margin:0;">Identifying a document's readers and its context relative to composing for specific global, diverse, and multicultural audiences; understanding how technical documents occupy and respond to social justice and community service contexts.</p>
+        </div>
+        <div style="font-size:16px;line-height:1.68;color:#2A2620;">
+          <p style="margin:0 0 16px;">Project analysis is identifying who your reader is, the context they operate in, and how the document you're creating responds to them and that context. It includes an awareness of diversity.</p>
+          <p style="margin:0 0 16px;">Professionally, I perform this analysis constantly. Am I presenting to operators or to leadership? Do they primarily speak English or another language? Are they a high-functioning team or a team in crisis? The academic version is different: rather than observing the audience, you decide on the audience. Either way, once that decision is made, it becomes clearer how to construct multimodal communication.</p>
+          <p style="margin:0;">Here, I assumed we weren't talking to trained athletes. The point was explicitly that anyone can do this workout anywhere — including a hotel room with no equipment. That guided which exercises I chose and how I instructed them.</p>
+        </div>
+      </article>
+
+      <article style="display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:32px;align-items:start;">
+        <div>
+          <div style="font-family:'IBM Plex Serif',serif;font-size:40px;font-weight:500;color:#B4531F;line-height:1;">SLO&nbsp;4</div>
+          <h2 style="font-family:'IBM Plex Serif',serif;font-weight:600;font-size:22px;line-height:1.2;margin:12px 0 6px;">Organizational Design</h2>
+          <p style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:1.5;letter-spacing:0.04em;color:#6B6660;margin:0;">Practicing strong research skills with primary and secondary sources to generate appropriate content; generating strong research questions and developing clear research practices.</p>
+        </div>
+        <div style="font-size:16px;line-height:1.68;color:#2A2620;">
+          <p style="margin:0 0 16px;">Organizational design is about researching the problem space with primary and secondary sources. For instance, when working out how to perform inverted rows, my research revealed that many hotel rooms don't have a table suitable for the method I planned to use first. So I led with my backup method instead — a towel wrapped around a doorknob.</p>
+          <p style="margin:0;">All three outcomes share one takeaway: none of them are ever fully complete when you begin. They are functions you return to throughout a project. Most of my improvements came in rounds of revision, and while I think that's fine, I could do better at catching gaps — like material constraints — in the planning phase rather than the revision phase.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer style="border-top:1px solid rgba(22,21,20,0.14);background:#161514;color:#C9C4BC;">
+    <div style="max-width:1080px;margin:0 auto;padding:26px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;">
+      <a href="index.dc.html" style="color:#C9C4BC;">← Back to home</a>
+      <span>ENGL 2210 · Portfolio · 2026</span>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+</body>
+</html>

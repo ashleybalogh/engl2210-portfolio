@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+  body{margin:0;background:#20262c;}
+  a{color:#1d5c94;} a:hover{color:#b0453b;}
+</style>
+</helmet>
+<div style="width:1080px;height:1440px;background:#f5f3ef;font-family:'Libre Franklin',sans-serif;color:#28323b;display:flex;flex-direction:column;overflow:hidden;position:relative;">
+
+  <!-- ══ TOP: NAVY HEADLINE PANEL ══ -->
+  <div style="background:#12263a;color:#fff;padding:52px 62px 44px;position:relative;">
+    <div style="position:absolute;top:0;left:0;width:100%;height:5px;background:#b0453b;"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <div style="display:flex;align-items:baseline;gap:12px;">
+        <span style="font-family:'Source Serif 4',serif;font-weight:700;font-size:30px;letter-spacing:-.01em;color:#fff;">RioTECH</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#7fb0dd;">× CNM Dual Credit</span>
+      </div>
+      <div style="background:#b0453b;color:#fff;font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:3px;">Now Enrolling · Fall 2027</div>
+    </div>
+    <h1 style="font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:80px;line-height:1.04;letter-spacing:-.02em;margin:38px 0 0;">Build robots.<br>Earn college credit.<br>Get hired.</h1>
+    <p style="font-size:24px;line-height:1.45;color:#c3ccd6;margin:24px 0 0;max-width:760px;">The new hands-on <strong style="color:#fff;">Mechatronics pathway</strong> at RioTECH — open now to Rio Rancho juniors and seniors.</p>
+  </div>
+
+  <!-- ══ HERO PHOTO ══ -->
+  <div style="width:100%;height:360px;position:relative;flex:none;background:#dcd7cd;">
+    <image-slot id="psa-hero" shape="rect" fit="cover" placeholder="Drop a photo: a student working at a robotics / mechatronics / PLC station" style="width:100%;height:100%;"></image-slot>
+  </div>
+
+  <!-- ══ BOTTOM: OFF-WHITE ══ -->
+  <div style="flex:1;padding:40px 62px 30px;display:flex;flex-direction:column;">
+
+    <!-- benefits 2x2 -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;letter-spacing:.08em;color:#1d5c94;">FREE COLLEGE CREDIT</div>
+        <div style="font-family:'Source Serif 4',serif;font-weight:600;font-size:25px;line-height:1.2;color:#12263a;margin-top:6px;">Graduate with CNM credit already earned</div>
+        <div style="font-size:16px;line-height:1.45;color:#5c6873;margin-top:5px;">Dual-credit courses — your tuition is covered by the state.</div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;letter-spacing:.08em;color:#3d7a55;">REAL EQUIPMENT</div>
+        <div style="font-family:'Source Serif 4',serif;font-weight:600;font-size:25px;line-height:1.2;color:#12263a;margin-top:6px;">Train on industry robots &amp; controls</div>
+        <div style="font-size:16px;line-height:1.45;color:#5c6873;margin-top:5px;">The same automation systems running on the factory floor.</div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;letter-spacing:.08em;color:#b0453b;">PAID INTERNSHIP</div>
+        <div style="font-family:'Source Serif 4',serif;font-weight:600;font-size:25px;line-height:1.2;color:#12263a;margin-top:6px;">Intern at Intel &amp; Castelion</div>
+        <div style="font-size:16px;line-height:1.45;color:#5c6873;margin-top:5px;">A direct path from the classroom to a hire.</div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;letter-spacing:.08em;color:#12263a;">$58K+ TO START</div>
+        <div style="font-family:'Source Serif 4',serif;font-weight:600;font-size:25px;line-height:1.2;color:#12263a;margin-top:6px;">Step into a real technician career</div>
+        <div style="font-size:16px;line-height:1.45;color:#5c6873;margin-top:5px;">Advanced-manufacturing wages, right here at home.</div>
+      </div>
+    </div>
+
+    <!-- stakes -->
+    <div style="margin-top:30px;border-top:2px solid #12263a;padding-top:24px;">
+      <p style="font-family:'Source Serif 4',serif;font-size:27px;line-height:1.35;color:#12263a;margin:0;text-wrap:pretty;">Intel and Castelion are hiring thousands of technicians in Rio Rancho through 2030. <strong style="color:#b0453b;">One of those seats has your name on it.</strong></p>
+    </div>
+
+    <!-- CTA band -->
+    <div style="margin-top:auto;background:#b0453b;color:#fff;border-radius:6px;padding:26px 34px;display:flex;justify-content:space-between;align-items:center;gap:24px;">
+      <div>
+        <div style="font-family:'Source Serif 4',serif;font-weight:700;font-size:30px;line-height:1.12;">Ask your counselor about Mechatronics.</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:.06em;color:#f4d0ca;margin-top:8px;">Grades 11–12 · No experience needed · Enroll for Fall 2027</div>
+      </div>
+      <div style="font-family:'Source Serif 4',serif;font-weight:700;font-size:34px;line-height:1;text-align:right;flex:none;">RioTECH</div>
+    </div>
+
+    <!-- footer -->
+    <div style="margin-top:16px;display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.05em;color:#a09a8e;">
+      <span>Rio Rancho Public Schools · RioTECH Career &amp; Technical Education · in partnership with CNM</span>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1080,&quot;height&quot;:1440}}"></script>
+</body>
+</html>

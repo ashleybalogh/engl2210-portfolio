@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{background:#F6F3EC;color:#161514;font-family:'IBM Plex Sans',sans-serif;-webkit-font-smoothing:antialiased;}
+  a{color:#B4531F;text-decoration:none;}
+  a:hover{color:#8A3D14;}
+  ::selection{background:#B4531F;color:#F6F3EC;}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column;">
+
+  <header style="position:sticky;top:0;z-index:50;background:rgba(246,243,236,0.88);backdrop-filter:blur(8px);border-bottom:1px solid rgba(22,21,20,0.14);">
+    <div style="max-width:1080px;margin:0 auto;padding:18px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
+      <a href="index.dc.html" style="display:flex;flex-direction:column;gap:2px;color:#161514;">
+        <span style="font-family:'IBM Plex Serif',serif;font-size:20px;font-weight:600;letter-spacing:-0.01em;">Ashley Balogh</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.18em;text-transform:uppercase;color:#6B6660;">English 2210 · Portfolio</span>
+      </a>
+      <nav style="display:flex;align-items:center;gap:26px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;">
+        <a href="index.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;">Home</a>
+        <a href="project-1.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;">Project 1</a>
+        <a href="project-2.dc.html" style="color:#161514;border-bottom:2px solid #B4531F;padding-bottom:3px;">Project 2</a>
+        <a href="project-3.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;">Project 3</a>
+      </nav>
+    </div>
+  </header>
+
+  <main style="flex:1;">
+    <section style="max-width:1080px;margin:0 auto;padding:80px 32px 40px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#B4531F;margin-bottom:22px;">Project Two · SLOs 3, 5 &amp; 7</div>
+      <h1 style="font-family:'IBM Plex Serif',serif;font-weight:500;font-size:clamp(34px,5.4vw,60px);line-height:1.04;letter-spacing:-0.02em;margin:0 0 24px;max-width:20ch;">CTE &amp; Manufacturing Workforce Alignment</h1>
+      <p style="font-size:18px;line-height:1.6;max-width:62ch;color:#3A3630;margin:0;">An analytical report for the Rio Rancho Public Schools Board examining the gap between career &amp; technical education and the region's manufacturing workforce — and what it would take to close it.</p>
+    </section>
+
+    <!-- ARTIFACT -->
+    <section style="max-width:1080px;margin:0 auto;padding:8px 32px 24px;">
+      <div style="border:1px solid rgba(22,21,20,0.16);background:#FCFAF6;">
+        <div style="position:relative;height:360px;overflow:hidden;background:#EDE8DE;border-bottom:1px solid rgba(22,21,20,0.12);">
+          <iframe src="CTE%20Manufacturing%20Alignment%20-%20Board%20Report.dc.html" title="Board Report preview" scrolling="no" style="position:absolute;top:0;left:0;width:1440px;height:1100px;border:0;transform:scale(0.62);transform-origin:top left;pointer-events:none;"></iframe>
+          <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(237,232,222,0) 62%,rgba(237,232,222,0.95) 100%);"></div>
+        </div>
+        <div style="padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;">
+          <div>
+            <div style="font-family:'IBM Plex Serif',serif;font-weight:600;font-size:19px;">Board Report — Full Document</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6B6660;margin-top:6px;">Analytical Report · MLA</div>
+          </div>
+          <a href="CTE%20Manufacturing%20Alignment%20-%20Board%20Report.dc.html" target="_blank" style="display:inline-flex;align-items:center;gap:10px;background:#161514;color:#F6F3EC;padding:13px 22px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.12em;text-transform:uppercase;">Open report →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLOs -->
+    <section style="max-width:1080px;margin:0 auto;padding:48px 32px 90px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#6B6660;border-top:1px solid rgba(22,21,20,0.16);padding-top:20px;margin-bottom:44px;">Reflection — Student Learning Outcomes</div>
+
+      <article style="display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:32px;margin-bottom:56px;align-items:start;">
+        <div>
+          <div style="font-family:'IBM Plex Serif',serif;font-size:40px;font-weight:500;color:#B4531F;line-height:1;">SLO&nbsp;3</div>
+          <h2 style="font-family:'IBM Plex Serif',serif;font-weight:600;font-size:22px;line-height:1.2;margin:12px 0 6px;">Content Development</h2>
+          <p style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:1.5;letter-spacing:0.04em;color:#6B6660;margin:0;">Understanding how genre conventions impact writing; using contextual information to place specialized information into the appropriate genre.</p>
+        </div>
+        <div style="font-size:16px;line-height:1.68;color:#2A2620;">
+          <p style="margin:0 0 16px;">The analytical report is a project right in my wheelhouse. I write similar reports regularly for my work. I found it was a great exercise to practice those same skills and apply them to a new topic I'm less familiar with.</p>
+          <p style="margin:0 0 16px;">Here, I was writing for a different audience, and it does require a level of detail in other areas given it was public-policy focused. That impacted my writing and made me think more carefully about what information needs to be presented to deliver the message in the most effective manner.</p>
+          <p style="margin:0;">In my consulting work, I'm frequently breaking through cultural barriers. Here, I'm breaking through policy barriers by making a strictly rational analysis.</p>
+        </div>
+      </article>
+
+      <article style="display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:32px;margin-bottom:56px;align-items:start;">
+        <div>
+          <div style="font-family:'IBM Plex Serif',serif;font-size:40px;font-weight:500;color:#B4531F;line-height:1;">SLO&nbsp;5</div>
+          <h2 style="font-family:'IBM Plex Serif',serif;font-weight:600;font-size:22px;line-height:1.2;margin:12px 0 6px;">Written Communication</h2>
+          <p style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:1.5;letter-spacing:0.04em;color:#6B6660;margin:0;">Composing clear, stylistically responsible prose that avoids errors and pays attention to audience needs.</p>
+        </div>
+        <div style="font-size:16px;line-height:1.68;color:#2A2620;">
+          <p style="margin:0 0 16px;">This project wasn't making a general or high-level argument. It rested on specific facts and figures, which meant the prose had to carry them cleanly.</p>
+          <p style="margin:0;">Policy discussions are easily derailed when credibility is damaged by a mistaken fact or figure. So composing clear communication without error was paramount — not as a matter of polish, but because the argument doesn't survive without it.</p>
+        </div>
+      </article>
+
+      <article style="display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:32px;align-items:start;">
+        <div>
+          <div style="font-family:'IBM Plex Serif',serif;font-size:40px;font-weight:500;color:#B4531F;line-height:1;">SLO&nbsp;7</div>
+          <h2 style="font-family:'IBM Plex Serif',serif;font-weight:600;font-size:22px;line-height:1.2;margin:12px 0 6px;">Reviewing and Editing</h2>
+          <p style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:1.5;letter-spacing:0.04em;color:#6B6660;margin:0;">Across media and contexts, ensuring final clear style, user-centered writing, and error-free spelling and mechanics.</p>
+        </div>
+        <div style="font-size:16px;line-height:1.68;color:#2A2620;">
+          <p style="margin:0;">Because the content had to be delivered without fault, this report required careful reviewing and editing at every pass — checking each figure against its source, confirming citations, and reading for style until the argument landed cleanly. Reviewing and editing wasn't the last step here. It was the step that made the writing credible.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer style="border-top:1px solid rgba(22,21,20,0.14);background:#161514;color:#C9C4BC;">
+    <div style="max-width:1080px;margin:0 auto;padding:26px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;">
+      <a href="index.dc.html" style="color:#C9C4BC;">← Back to home</a>
+      <span>ENGL 2210 · Portfolio · 2026</span>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+</body>
+</html>

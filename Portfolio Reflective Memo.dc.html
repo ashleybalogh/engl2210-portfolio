@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&amp;family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700&amp;family=IBM+Plex+Serif:wght@500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  doc-page:not(:defined){visibility:hidden}
+  @media print{#site-bar{display:none!important}}
+  body{margin:0;background:#e7e9ec;}
+</style>
+</helmet>
+  <div id="site-bar" style="position:sticky;top:0;z-index:50;background:rgba(246,243,236,0.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(22,21,20,0.14);margin:-8px 0 20px;">
+    <div style="max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+      <a href="index.dc.html" style="display:flex;flex-direction:column;gap:2px;color:#161514;text-decoration:none;">
+        <span style="font-family:'IBM Plex Serif',Georgia,serif;font-size:18px;font-weight:600;letter-spacing:-0.01em;">Ashley Balogh</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:0.18em;text-transform:uppercase;color:#6B6660;">English 2210 · Portfolio</span>
+      </a>
+      <nav style="display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;">
+          <a href="index.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;text-decoration:none;">Home</a>
+          <a href="project-1.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;text-decoration:none;">Project 1</a>
+          <a href="project-2.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;text-decoration:none;">Project 2</a>
+          <a href="project-3.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;text-decoration:none;">Project 3</a>
+          <a href="Portfolio%20Reflective%20Memo.dc.html" style="color:#161514;padding-bottom:3px;border-bottom:2px solid #B4531F;white-space:nowrap;flex-shrink:0;text-decoration:none;">Reflective Memo</a>
+      </nav>
+    </div>
+  </div>
+<x-import component-from-global-scope="doc-page" from="./doc-page.js" size="letter" margin="0.9in" hint-size="100%,100%">
+
+
+  <div slot="header" style="display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#98a2ad;padding-bottom:4px;border-bottom:1px solid #e4e7eb;">
+    <span>Portfolio Reflective Memo</span>
+    <span>Ashley Balogh</span>
+  </div>
+
+  <div slot="footer" style="display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#98a2ad;padding-top:4px;border-top:1px solid #e4e7eb;">
+    <span>ENGL 2210 · Professional and Technical Writing</span>
+    <span>Summative Reflection</span>
+  </div>
+
+  <div style="border-top:4px solid #12263a;padding-top:14px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b0453b;font-weight:600;">Memorandum</div>
+    <h1 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:24px;line-height:1.14;letter-spacing:-.015em;color:#12263a;margin:8px 0 0;max-width:24ch;">Portfolio Reflective Memo</h1>
+    <div style="width:56px;height:3px;background:#b0453b;margin:14px 0 0;"></div>
+  </div>
+
+  <div style="margin:18px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;border-top:1px solid #dbe0e6;border-bottom:1px solid #dbe0e6;padding:11px 0;font-family:'Libre Franklin',sans-serif;font-size:13.5px;line-height:1.45;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#98a2ad;padding-top:3px;">To</div>
+    <div style="color:#12263a;font-weight:500;">Dr. Ying Xu</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#98a2ad;padding-top:3px;">From</div>
+    <div style="color:#12263a;font-weight:500;">Ashley Balogh</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#98a2ad;padding-top:3px;">Date</div>
+    <div style="color:#12263a;font-weight:500;">{{ memoDate }}</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#98a2ad;padding-top:3px;">Subject</div>
+    <div style="color:#12263a;font-weight:500;">Reflection on ENGL 2210 student learning outcomes</div>
+  </div>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:16px 0 7px;">Introduction</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">I entered ENGL 2210 as a working technical writer who had never studied technical writing. I co-founded and led Cascadia Nutrition, an FDA-registered contract manufacturer acquired by ByHeart in 2022, and I now consult on Operational Excellence at manufacturing facilities across the country. Procedures, client assessments, and stakeholder reports are my ordinary output.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 0;text-wrap:pretty;">What this course gave me was not the ability to write, but a vocabulary and structure for decisions I had been making by instinct. I used to write by instinct. I am leaving this course writing by intent.</p>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Project Planning</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">Project planning is the full lifecycle of a document, from ideation through research, drafting, revising, and finalizing. Consulting requires that I scope every project first, so the customer and I agree on the job to be done.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 0;text-wrap:pretty;">For Project 1, I excluded the topics I couldn't demonstrate in a hotel room, then sketched what I would show. For Project 2, the scope moved mid-project: discovering that Intel already funds a CNM Mechatronics program producing exactly the credentials its own Rio Rancho posting requires restructured the argument. What I had framed as a program gap became a connection gap. Planning is not a "one and one" phase. Instead, it is a function you return to.</p>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Project Analysis</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">Project analysis is identifying who your reader is and the context they operate in. Professionally I observe that audience: operators or leadership, a strong team or a team in crisis. The academic version is different. You decide on the audience, and that decision clarifies how to construct the communication.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 0;text-wrap:pretty;">For Project 1, I assumed we weren't talking to trained athletes. The point was that anyone can do this workout anywhere, including a hotel room with no equipment. That guided which exercises I chose and how I instructed them: modification slides for every movement, a safety section distinguishing muscle fatigue from joint pain, a squat progression starting at 50. For Project 2, the RRPS Board of Education, a reader with financial authority but limited expertise in credentialing, governed every figure and recommendation.</p>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Content Development</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">Content development is about placing specialized information into the appropriate genre. The analytical report is right in my wheelhouse, so the exercise was applying familiar skills to an unfamiliar topic and a public-policy audience, which required a different level of detail and made me think harder about what information delivers the message.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">In my consulting work, I'm frequently breaking through cultural barriers. Here, I was breaking through policy barriers by making a strictly rational analysis.</p>
+  
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Organizational Design</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">Organizational design covers research practices and clear research questions. For Project 1, researching inverted rows revealed that many hotel rooms lack a suitable table, so I led with my backup instead, a towel wrapped around a doorknob. That discovery reorganized four slides and the voiceover.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 0;text-wrap:pretty;">For Project 3, it meant building from the current situation, through the project plan, to a conclusion, because the Board needs to arrive at the recommendation already ready to agree with it. If the Board reaches the ask before it has accepted the problem, the ask reads as expensive. If it reaches the ask after the analysis and the plan, it reads as the obvious next step. Of the three projects, this one carries the most weight here.</p>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Written Communication</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">Project 2 rested on specific facts and figures, so the writing had to carry them cleanly. Policy discussions are easily derailed when credibility is damaged by a mistaken fact or figure. So composing without error was paramount, not as a matter of polish, but because the argument doesn't survive without it.</p>
+  
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Reviewing and Editing</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">Project 2 required reviewing and editing at every pass: each figure checked against its source, citations confirmed, the whole read for style until the argument landed cleanly. This was step that made the writing credible in an analytical report.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 0;text-wrap:pretty;">The Project 2 revision is the fullest evidence of this outcome. Rather than treating feedback about an underdeveloped empirical research stream as a surface problem, I made three substantive changes, to methodology, findings, and discussion, each documented with its rationale in a revision memo.</p>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Visual Communication</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 0;text-wrap:pretty;">Project 2 carries five figures, each answering a question the reader should absorb at a glance. The pathway alignment matrix is the strongest: it renders the central finding of the report, that zero of eight RioTECH pathways produce the credentials Intel names first, in a table a Board member reads in five seconds. Project 1 required sustaining the five design principles across 17 slides.&nbsp;</p>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Content Management</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">Content management was critical in deciding what from Project 2 needed to move into the Project 3 proposal. A proposal can't be as detailed as the report, but it does need to be as convincing. That meant identifying which findings were load-bearing and leaving the rest behind.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">The PSA is an even more distilled content management problem. One format, in my case a flyer, and one job: communicate the value of the proposed program to the students it's built for. This portfolio raised the same question at a different scale. How do I organize all of these projects into a cohesive portfolio.</p>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:13px 0 6px;">Production and Delivery</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">This semester produced a voiceover video, a designed report, a narrated proposal deck, a print PSA, and a web portfolio, each with its own constraint. Project 3 was a formal proposal to a board, so it required delivery that sounded professional and well grounded, but natural as well. Ideally it doesn't sound so much like reading a script as talking through the proposal comfortably.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 0;text-wrap:pretty;">The portfolio itself becomes a production and delivery piece. How do I package these pieces for easy review by someone encountering them for the first time? Production constraints become rhetorical constraints.</p>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:16px 0 7px;">Conclusion</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 8px;text-wrap:pretty;">Three things will outlast this semester. The analytical and prescriptive distinction is useful in consulting, where clients ask for a recommendation when what they need first is an assessment. Explicit audience construction, written down rather than assumed, applies to every client deliverable. And the reflective practice itself: this course asked me to name the principles underneath writing I was already producing.</p>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.55;color:#22303c;margin:0 0 0;text-wrap:pretty;">These outcomes share one takeaway I wrote in my first reflection and still believe: none of them are ever complete until the whole project is complete. They are functions you return to throughout a project.<br><br>I came into this course writing by instinct. I am leaving it writing by intent.</p>
+
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;memoDate&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;July 28, 2026&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return { memoDate: this.props.memoDate ?? "July 28, 2026" };
+  }
+}
+</script>
+</body>
+</html>

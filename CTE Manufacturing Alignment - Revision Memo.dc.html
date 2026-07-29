@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&amp;family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Serif:wght@500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  doc-page:not(:defined){visibility:hidden}
+  @media print{#site-bar{display:none!important}}
+  body{margin:0;background:#e7e9ec;}
+</style>
+</helmet>
+  <div id="site-bar" style="position:sticky;top:0;z-index:50;background:rgba(246,243,236,0.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(22,21,20,0.14);margin:-8px 0 20px;">
+    <div style="max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+      <a href="index.dc.html" style="display:flex;flex-direction:column;gap:2px;color:#161514;text-decoration:none;">
+        <span style="font-family:'IBM Plex Serif',Georgia,serif;font-size:18px;font-weight:600;letter-spacing:-0.01em;">Ashley Balogh</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:0.18em;text-transform:uppercase;color:#6B6660;">English 2210 · Portfolio</span>
+      </a>
+      <nav style="display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;">
+          <a href="index.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;text-decoration:none;">Home</a>
+          <a href="project-1.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;text-decoration:none;">Project 1</a>
+          <a href="project-2.dc.html" style="color:#161514;padding-bottom:3px;border-bottom:2px solid #B4531F;white-space:nowrap;flex-shrink:0;text-decoration:none;">Project 2</a>
+          <a href="project-3.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;text-decoration:none;">Project 3</a>
+          <a href="Portfolio%20Reflective%20Memo.dc.html" style="color:#6B6660;padding-bottom:3px;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0;text-decoration:none;">Reflective Memo</a>
+      </nav>
+    </div>
+  </div>
+<x-import component-from-global-scope="doc-page" from="./doc-page.js" size="letter" margin="0.9in" hint-size="100%,100%">
+
+
+  <div slot="header" style="display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#98a2ad;padding-bottom:4px;border-bottom:1px solid #e4e7eb;">
+    <span>Memorandum · Project 2 Revision</span>
+    <span>Ashley Balogh</span>
+  </div>
+
+  <div slot="footer" style="display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#98a2ad;padding-top:4px;border-top:1px solid #e4e7eb;">
+    <span>ENGL 2210 · Professional and Technical Writing</span>
+    <span>Revision Memo</span>
+  </div>
+
+  <div style="border-top:4px solid #12263a;padding-top:14px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b0453b;font-weight:600;">Memorandum</div>
+    <h1 style="font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:29px;line-height:1.16;letter-spacing:-.015em;color:#12263a;margin:12px 0 0;max-width:26ch;">Project 2 Revision: CTE–Manufacturing Workforce Alignment Analytical Report</h1>
+    <div style="width:56px;height:3px;background:#b0453b;margin:18px 0 0;"></div>
+  </div>
+
+  <div style="margin:22px 0 0;display:grid;grid-template-columns:auto 1fr;gap:7px 18px;border-top:1px solid #dbe0e6;border-bottom:1px solid #dbe0e6;padding:16px 0;font-family:'Libre Franklin',sans-serif;font-size:13.5px;line-height:1.45;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#98a2ad;padding-top:3px;">To</div>
+    <div style="color:#12263a;font-weight:500;">Dr. Ying Xu</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#98a2ad;padding-top:3px;">From</div>
+    <div style="color:#12263a;font-weight:500;">Ashley Balogh </div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#98a2ad;padding-top:3px;">Date</div>
+    <div style="color:#12263a;font-weight:500;">{{ memoDate }}</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#98a2ad;padding-top:3px;">Re</div>
+    <div style="color:#12263a;font-weight:500;">Revisions made in response to Project 2 feedback</div>
+  </div>
+
+  <h2 style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d5c94;margin:26px 0 10px;">Purpose</h2>
+  <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15.5px;line-height:1.62;color:#22303c;margin:0;text-wrap:pretty;">This memo accompanies the revised version of the analytical report submitted for Project 2 in the Portfolio. I summarize the feedback received from Dr. Ying Xu and the revisions I made to the Analytical Report.</p>
+
+  <div style="margin:26px 0 0;background:#f7f8fa;border-top:2px solid #b0453b;padding:18px 22px 20px;break-inside:avoid;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#7d8894;font-weight:600;">Summary of changes</div>
+    <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.6;color:#22303c;margin:9px 0 0;text-wrap:pretty;">The primary feedback was related to the brevity of empirical research present in the report. Accordingly, I made three revisions to the empirical research stream:</p>
+    <div style="margin-top:15px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:11px 14px;align-items:baseline;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;color:#b0453b;letter-spacing:.04em;">01</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:13.5px;line-height:1.5;color:#22303c;"><span style="font-weight:600;color:#12263a;">Methodology specificity</span><span style="color:#4a5763;">, describing the systematic nature of the field work.</span></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;color:#b0453b;letter-spacing:.04em;">02</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:13.5px;line-height:1.5;color:#22303c;"><span style="font-weight:600;color:#12263a;">Employer co-investment analysis</span><span style="color:#4a5763;">, credential and readiness gaps as observed in the field.</span></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;color:#b0453b;letter-spacing:.04em;">03</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-size:13.5px;line-height:1.5;color:#22303c;"><span style="font-weight:600;color:#12263a;">Practitioner analysis in the Discussion</span><span style="color:#4a5763;">, how co-investment addresses the gap.</span></div>
+    </div>
+  </div>
+
+  <section style="margin-top:30px;break-inside:avoid;">
+    <div style="display:flex;align-items:baseline;gap:12px;border-bottom:1px solid #dbe0e6;padding-bottom:8px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#b0453b;">Revision 1</span>
+      <h2 style="font-family:'Source Serif 4',Georgia,serif;font-size:19px;font-weight:600;color:#12263a;margin:0;line-height:1.25;">Empirical Research Methodology</h2>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#98a2ad;margin-left:auto;white-space:nowrap;">Research Methods</span>
+    </div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr);gap:13px;">
+      <div style="background:#f2f4f7;padding:11px 14px;border-radius:3px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#7d8894;margin-bottom:4px;">Feedback received</div>
+        <div style="font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:14.5px;line-height:1.55;color:#3a4753;">The empirical research section was underdeveloped relative to the online and print research streams.</div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#1d5c94;font-weight:600;margin-bottom:5px;">What changed</div>
+        <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.6;color:#22303c;margin:0;text-wrap:pretty;">The empirical research paragraph was expanded to specify the number of facilities observed (more than a dozen), the structured framework through which observations were conducted (Redzone connected workforce platform implementation), the four specific dimensions assessed at each facility, and the pattern finding that emerged. Operations leadership frequently assessed operational readiness as a separate qualification from credentialed.</p>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#1d5c94;font-weight:600;margin-bottom:5px;">Why</div>
+        <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.6;color:#22303c;margin:0;text-wrap:pretty;">The original paragraph described the observation activity but did not report what was found. The revision makes the empirical stream as specific as the online and print streams for its focus and content.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-top:32px;break-inside:avoid;">
+    <div style="display:flex;align-items:baseline;gap:12px;border-bottom:1px solid #dbe0e6;padding-bottom:8px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#b0453b;">Revision 2</span>
+      <h2 style="font-family:'Source Serif 4',Georgia,serif;font-size:19px;font-weight:600;color:#12263a;margin:0;line-height:1.25;">Employer Co-Investment Analysis</h2>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#98a2ad;margin-left:auto;white-space:nowrap;">Finding 2, ¶3</span>
+    </div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr);gap:13px;">
+      <div style="background:#f2f4f7;padding:11px 14px;border-radius:3px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#7d8894;margin-bottom:4px;">Feedback received</div>
+        <div style="font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:14.5px;line-height:1.55;color:#3a4753;">The empirical research was almost missing in the body of the report, appearing only in a few lines.</div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#1d5c94;font-weight:600;margin-bottom:5px;">What changed</div>
+        <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.6;color:#22303c;margin:0;text-wrap:pretty;">The employer-side caveat paragraph in Finding 2 was expanded to include three empirical observations: the specific pattern plant managers report when describing undertrained candidates (an operational context gap rather than a credential gap), the measurable difference observed at facilities implementing structured onboarding through buddy and mentor systems, and the quantified outcomes documented at those facilities, a 35% reduction in employee turnover and an 81% increase in frontline engagement. The Redzone platform data was integrated as empirical evidence rather than cited only in the Discussion section.</p>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#1d5c94;font-weight:600;margin-bottom:5px;">Why</div>
+        <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.6;color:#22303c;margin:0;text-wrap:pretty;">The original paragraph relied entirely on Cappelli (2015) and Workcred (2023) to make the employer co-investment argument. Field observation is the one source in this report that can speak to what the gap looks like inside a facility rather than in aggregate national data.&nbsp;</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-top:32px;break-inside:avoid;">
+    <div style="display:flex;align-items:baseline;gap:12px;border-bottom:1px solid #dbe0e6;padding-bottom:8px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#b0453b;">Revision 3</span>
+      <h2 style="font-family:'Source Serif 4',Georgia,serif;font-size:19px;font-weight:600;color:#12263a;margin:0;line-height:1.25;">Personal Analytical Voice</h2>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#98a2ad;margin-left:auto;white-space:nowrap;">Discussion, Point 3</span>
+    </div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr);gap:13px;">
+      <div style="background:#f2f4f7;padding:11px 14px;border-radius:3px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#7d8894;margin-bottom:4px;">Feedback received</div>
+        <div style="font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:14.5px;line-height:1.55;color:#3a4753;">More personal approach and analysis was requested; empirical research was noted as underrepresented throughout.</div>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#1d5c94;font-weight:600;margin-bottom:5px;">What changed</div>
+        <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.6;color:#22303c;margin:0;text-wrap:pretty;">Discussion Point 3 was rewritten drawing conclusions from the Co-Investment observations. The first reframes Intel's MEGA Hiring Event and the Arizona apprenticeship through a practitioner lens, interpreting employer behavior as evidence of a co-investment gap rather than simply a credential gap. This is a conclusion drawn from direct observation of how manufacturers in other sectors respond to the same dynamic. The second develops the structured onboarding argument using Redzone implementation data as empirical evidence of what co-investment produces at the facility level. The third draws the analytical connection between field observation findings, the Board's three recommendations, and the sequencing logic that underlies them.</p>
+      </div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#1d5c94;font-weight:600;margin-bottom:5px;">Why</div>
+        <p style="font-family:'Source Serif 4',Georgia,serif;font-size:15px;line-height:1.6;color:#22303c;margin:0;text-wrap:pretty;">The original Discussion Point 3 cited field observation but did not describe it or make a connection to the conclusion. The revision makes the personal perspective the context for this conclusion, ultimately strengthening both the conclusion and the credibility of the personal analytical voice used as empirical evidence.</p>
+      </div>
+    </div>
+  </section>
+
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;memoDate&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;July 28, 2026&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return { memoDate: this.props.memoDate ?? "July 28, 2026" };
+  }
+}
+</script>
+</body>
+</html>
